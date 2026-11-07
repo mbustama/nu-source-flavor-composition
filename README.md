@@ -36,12 +36,12 @@ data/              the numbers behind every figure (CSV)
 | [`fig06_stacks.pdf`](figures/paper/fig06_stacks.pdf) | **Fig. 6.** Four stacked Seyfert galaxies, and a population of TXS 0506+056-like flares. |
 | [`fig07_source_nue_fraction.pdf`](figures/paper/fig07_source_nue_fraction.pdf) | **Fig. 7.** The fraction of electron neutrinos made at the source, for sources that make no tau neutrinos. |
 | [`fig08_magnetic_field.pdf`](figures/paper/fig08_magnetic_field.pdf) | **Fig. 8.** How precisely the magnetic field in the source is measured, from the synchrotron cooling of pions and muons. |
-| [`fig09_telescope_responses.pdf`](figures/paper/fig09_telescope_responses.pdf) | **Fig. 9.** The eight telescopes' effective areas and angular errors. |
-| [`fig10_events_energy_ngc1068.pdf`](figures/paper/fig10_events_energy_ngc1068.pdf) | **Fig. 10.** Events around NGC 1068 against measured energy, per telescope and sample: the source's, per flavor, and the backgrounds. |
-| [`fig11_cooling.pdf`](figures/paper/fig11_cooling.pdf) | **Fig. 11.** How strongly a source without synchrotron cooling is excluded, against the true critical energy. |
-| [`fig12_shower_threshold.pdf`](figures/paper/fig12_shower_threshold.pdf) | **Fig. 12.** How strongly muon damping, neutron decay and no tau neutrinos are excluded, against the water telescopes' shower threshold. |
-| [`fig13_ngc1068_model_spectra.pdf`](figures/paper/fig13_ngc1068_model_spectra.pdf) | **Fig. 13.** NGC 1068 with four spectra: IceCube's power law, a power law with a cutoff, and the disk-corona and torus-wind models. |
-| [`fig14_variants.pdf`](figures/paper/fig14_variants.pdf) | **Fig. 14.** How each alternative modeling choice changes the results of all eight telescopes. |
+| [`figA1_telescope_responses.pdf`](figures/paper/figA1_telescope_responses.pdf) | **Fig. A.1.** The eight telescopes' effective areas and angular errors. |
+| [`figC1_events_energy_ngc1068.pdf`](figures/paper/figC1_events_energy_ngc1068.pdf) | **Fig. C.1.** Events around NGC 1068 against measured energy, per telescope and sample: the source's, per flavor, and the backgrounds. |
+| [`figE1_cooling.pdf`](figures/paper/figE1_cooling.pdf) | **Fig. E.1.** How strongly a source without synchrotron cooling is excluded, against the true critical energy. |
+| [`figF1_shower_threshold.pdf`](figures/paper/figF1_shower_threshold.pdf) | **Fig. F.1.** How strongly muon damping, neutron decay and no tau neutrinos are excluded, against the water telescopes' shower threshold. |
+| [`figF2_ngc1068_model_spectra.pdf`](figures/paper/figF2_ngc1068_model_spectra.pdf) | **Fig. F.2.** NGC 1068 with four spectra: IceCube's power law, a power law with a cutoff, and the disk-corona and torus-wind models. |
+| [`figF3_variants.pdf`](figures/paper/figF3_variants.pdf) | **Fig. F.3.** How each alternative modeling choice changes the results of all eight telescopes. |
 
 ### `figures/flavor_at_earth/`
 
@@ -95,10 +95,10 @@ data/              the numbers behind every figure (CSV)
 | File | What it draws |
 |---|---|
 | [`1_flavor_at_earth.ipynb`](notebooks/1_flavor_at_earth.ipynb) | The flavor triangles: Figs. 1, 3, 4, 5 and 6, and the triangles in `figures/flavor_at_earth/`. |
-| [`2_flavor_at_the_source.ipynb`](notebooks/2_flavor_at_the_source.ipynb) | The electron-neutrino fraction at the source and the magnetic field: Figs. 7, 8 and 11, and `figures/flavor_at_the_source/`. |
-| [`3_what_it_takes.ipynb`](notebooks/3_what_it_takes.ipynb) | Lower shower thresholds, more sources, brighter flares: Fig. 12 and `figures/what_it_takes/`. |
-| [`4_robustness.ipynb`](notebooks/4_robustness.ipynb) | NGC 1068's spectrum, the modeling choices and IceCube's samples: Figs. 13 and 14, and `figures/robustness/`. |
-| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | Spectra, fluxes, the telescopes and the events: Figs. 2, 9 and 10, and `figures/inputs/`. |
+| [`2_flavor_at_the_source.ipynb`](notebooks/2_flavor_at_the_source.ipynb) | The electron-neutrino fraction at the source and the magnetic field: Figs. 7, 8 and E.1, and `figures/flavor_at_the_source/`. |
+| [`3_what_it_takes.ipynb`](notebooks/3_what_it_takes.ipynb) | Lower shower thresholds, more sources, brighter flares: Fig. F.1 and `figures/what_it_takes/`. |
+| [`4_robustness.ipynb`](notebooks/4_robustness.ipynb) | NGC 1068's spectrum, the modeling choices and IceCube's samples: Figs. F.2 and F.3, and `figures/robustness/`. |
+| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | Spectra, fluxes, the telescopes and the events: Figs. 2, A.1 and C.1, and `figures/inputs/`. |
 
 ## Plotting code (`plotting/`)
 

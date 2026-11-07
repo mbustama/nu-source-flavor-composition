@@ -1,0 +1,27 @@
+# N sources with NGC 1068's flux, spread evenly over five equal-area declination bands, fitted jointly; 10 yr.
+# Delta chi^2 with which a true pion-decay source excludes a muon-damped source (0:1:0), a neutron-decay source (1:0:0) and any source that makes no tau neutrinos (f_tau,S = 0).
+n_sources,telescopes,shower_thresholds,systematics,vs_muon_damped,vs_neutron_decay,vs_no_nutau
+5,icecube_arca_gvd,published,all,0.08027762,0.8265146,0.005048073
+10,icecube_arca_gvd,published,all,0.1572906,1.626148,0.009885866
+20,icecube_arca_gvd,published,all,0.3091806,3.209208,0.01923701
+30,icecube_arca_gvd,published,all,0.459829,4.782265,0.02826541
+5,icecube_arca_gvd,published,statistics only,0.09750356,0.9922918,0.005520746
+10,icecube_arca_gvd,published,statistics only,0.1950071,1.984584,0.01104149
+20,icecube_arca_gvd,published,statistics only,0.3900142,3.969167,0.02208298
+30,icecube_arca_gvd,published,statistics only,0.5850214,5.953751,0.03312448
+5,all_eight,published,all,1.309203,13.06669,0.02204212
+10,all_eight,published,all,2.589753,25.86597,0.04347486
+20,all_eight,published,all,5.109616,51.11514,0.08594707
+30,all_eight,published,all,7.584378,75.99323,0.1281766
+5,all_eight,published,statistics only,1.431186,14.6657,0.02260011
+10,all_eight,published,statistics only,2.862372,29.3314,0.04520023
+20,all_eight,published,statistics only,5.724744,58.6628,0.09040045
+30,all_eight,published,statistics only,8.587116,87.9942,0.1356007
+5,all_eight,icecube-turnon,all,2.563337,24.72811,0.02898753
+10,all_eight,icecube-turnon,all,5.028696,48.11321,0.0568701
+20,all_eight,icecube-turnon,all,9.841997,93.64346,0.1119477
+30,all_eight,icecube-turnon,all,14.54038,138.1159,0.1666739
+5,all_eight,icecube-turnon,statistics only,2.760677,28.22456,0.03042516
+10,all_eight,icecube-turnon,statistics only,5.521353,56.44912,0.06085031
+20,all_eight,icecube-turnon,statistics only,11.04271,112.8982,0.1217006
+30,all_eight,icecube-turnon,statistics only,16.56406,169.3474,0.1825509

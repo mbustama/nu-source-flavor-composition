@@ -1,0 +1,5 @@
+# Flavor composition at Earth of three source compositions, after oscillations (NuFIT 6.1, normal ordering, best fit).
+source_composition,f_e,f_mu,f_tau
+pion decay (1:2:0),0.3263751,0.3432199,0.330405
+muon damped (0:1:0),0.2154914,0.4070841,0.3774245
+neutron decay (1:0:0),0.5481426,0.2154914,0.236366

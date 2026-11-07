@@ -1,0 +1,16 @@
+# One row per scan in this folder, with its 68% and 95% C.L. intervals on f_e,S (one parameter).
+file,source,telescopes,ci68_lo,ci68_hi,ci95_lo,ci95_hi
+ngc1068__icecube.csv,"NGC 1068, 10 yr",IceCube,0,1,0,1
+ngc1068__icecube_arca_gvd.csv,"NGC 1068, 10 yr",IceCube + KM3NeT/ARCA + Baikal-GVD,0,1,0,1
+ngc1068__all_eight.csv,"NGC 1068, 10 yr",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2,0,0.7878464,0,1
+txs_steady__icecube.csv,"TXS 0506+056, steady, 10 yr",IceCube,0,1,0,1
+txs_steady__icecube_arca_gvd.csv,"TXS 0506+056, steady, 10 yr",IceCube + KM3NeT/ARCA + Baikal-GVD,0,1,0,1
+txs_steady__all_eight.csv,"TXS 0506+056, steady, 10 yr",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2,0,0.776297,0,1
+txs_flare__icecube.csv,"TXS 0506+056, 2014-15 flare, 158 d",IceCube,0,1,0,1
+txs_flare__icecube_arca_gvd.csv,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD,0,1,0,1
+txs_flare__all_eight.csv,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2,0.06495365,0.5730055,0,0.7776441
+txs_flare_suppressed_x1_158d__icecube.csv,"TXS 0506+056-like flare, 1 x the 2014-15 fluence in 158 d, suppressed below 30 TeV",IceCube,0,1,0,1
+txs_flare_suppressed_x1_158d__icecube_arca_gvd.csv,"TXS 0506+056-like flare, 1 x the 2014-15 fluence in 158 d, suppressed below 30 TeV",IceCube + KM3NeT/ARCA + Baikal-GVD,0,0.9821763,0,1
+txs_flare_suppressed_x1_158d__all_eight.csv,"TXS 0506+056-like flare, 1 x the 2014-15 fluence in 158 d, suppressed below 30 TeV",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2,0.1016904,0.5449611,0,0.7287792
+seyferts__all_eight.csv,"NGC 1068 + three Seyfert galaxies, stacked, 10 yr",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2,0.02485055,0.5836944,0,0.7828785
+flare_population__all_eight.csv,"A population of TXS 0506+056-like flares, 10 yr",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2,0.2436597,0.4190697,0.1530141,0.4974921

@@ -1,0 +1,8 @@
+# Each water telescope's published shower selection: half-efficiency deposited energy for horizontal showers.
+telescope,published_turnon_TeV
+Baikal-GVD,20.4121
+HUNT,10
+KM3NeT/ARCA,6.8958
+NEON,6.8958
+P-ONE,6.8958
+TRIDENT,7.2069

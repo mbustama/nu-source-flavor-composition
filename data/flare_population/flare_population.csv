@@ -1,0 +1,10 @@
+# Expected number of TXS 0506+056-like flares in 10 yr per fluence bin (bins start at fluence_lo and are 0.6 x fluence_lo wide on the plot), for N(>F) proportional to F^-3/2 with one flare at least as bright as the 2014-15 flare per decade.
+fluence_lo_x_txs_2014_15,expected_flares_10yr
+0.01,807.5499
+0.03,160.8273
+0.1,25.53697
+0.3,5.085806
+1,0.8075499
+3,0.1608273
+10,0.02553697
+30,0.006085806

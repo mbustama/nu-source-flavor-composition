@@ -1,0 +1,7 @@
+# The telescopes' sites drawn in Fig. 2 (latitude north, longitude east, in degrees).
+telescope,latitude_deg,longitude_deg,source
+IceCube,-90,0,the South Pole (IceCube-Gen2 too)
+KM3NeT/ARCA,36.26667,16.1,"the KM3NeT-Italy site, KM3NeT Letter of Intent, J. Phys. G 43, 084001 (2016)"
+Baikal-GVD,51.76667,104.4,"Baikal-GVD, arXiv:2507.01893"
+P-ONE,47.76667,-127.7667,"Ocean Networks Canada's Cascadia Basin site, STRAW, JINST 14, P02013 (2019)"
+TRIDENT,17.4,114,"TRIDENT, Nat. Astron. 7, 1497 (2023); NEON and HUNT drawn there too (our assumption)"

@@ -29,13 +29,14 @@ data/              the numbers behind every figure (CSV)
 | File | Description |
 |---|---|
 | [`fig01_ngc1068.pdf`](figures/paper/fig01_ngc1068.pdf) | **Fig. 1.** NGC 1068: the flavor composition at Earth that the telescopes could measure in 10 years, with published and lower shower thresholds. |
-| [`fig02_spectra.pdf`](figures/paper/fig02_spectra.pdf) | **Fig. 2.** The sources' neutrino spectra, IceCube's measurements and the diffuse flux, with the shower thresholds. |
-| [`fig03_steady_sources.pdf`](figures/paper/fig03_steady_sources.pdf) | **Fig. 3.** NGC 1068 and the steady TXS 0506+056, at the published shower thresholds and at lower ones. |
-| [`fig04_flares.pdf`](figures/paper/fig04_flares.pdf) | **Fig. 4.** A TXS 0506+056-like flare: its 2014-15 fluence and ten times more, within 158, 10 and 1 days. |
-| [`fig05_telescopes_and_thresholds.pdf`](figures/paper/fig05_telescopes_and_thresholds.pdf) | **Fig. 5.** NGC 1068: the telescopes added one at a time against the water telescopes' shower threshold. |
-| [`fig06_stacks.pdf`](figures/paper/fig06_stacks.pdf) | **Fig. 6.** Four stacked Seyfert galaxies, and a population of TXS 0506+056-like flares. |
-| [`fig07_source_nue_fraction.pdf`](figures/paper/fig07_source_nue_fraction.pdf) | **Fig. 7.** The fraction of electron neutrinos made at the source, for sources that make no tau neutrinos. |
-| [`fig08_magnetic_field.pdf`](figures/paper/fig08_magnetic_field.pdf) | **Fig. 8.** The magnetic field in the source recovered at 68% C.L. against the true field, from the synchrotron cooling of pions and muons. |
+| [`fig02_schematic.pdf`](figures/paper/fig02_schematic.pdf) | **Fig. 2.** A schematic: the two kinds of source, the flavor composition at the source and at Earth, and the telescopes' sites. |
+| [`fig03_spectra.pdf`](figures/paper/fig03_spectra.pdf) | **Fig. 3.** The sources' neutrino spectra, IceCube's measurements and the diffuse flux, with the shower thresholds. |
+| [`fig04_steady_sources.pdf`](figures/paper/fig04_steady_sources.pdf) | **Fig. 4.** NGC 1068 and the steady TXS 0506+056, at the published shower thresholds and at lower ones. |
+| [`fig05_flares.pdf`](figures/paper/fig05_flares.pdf) | **Fig. 5.** A TXS 0506+056-like flare: its 2014-15 fluence and ten times more, within 158, 10 and 1 days. |
+| [`fig06_telescopes_and_thresholds.pdf`](figures/paper/fig06_telescopes_and_thresholds.pdf) | **Fig. 6.** NGC 1068: the telescopes added one at a time against the water telescopes' shower threshold. |
+| [`fig07_stacks.pdf`](figures/paper/fig07_stacks.pdf) | **Fig. 7.** Four stacked Seyfert galaxies, and a population of TXS 0506+056-like flares. |
+| [`fig08_source_nue_fraction.pdf`](figures/paper/fig08_source_nue_fraction.pdf) | **Fig. 8.** The fraction of electron neutrinos made at the source, for sources that make no tau neutrinos. |
+| [`fig09_magnetic_field.pdf`](figures/paper/fig09_magnetic_field.pdf) | **Fig. 9.** The magnetic field in the source recovered at 68% C.L. against the true field, from the synchrotron cooling of pions and muons. |
 | [`figA1_telescope_responses.pdf`](figures/paper/figA1_telescope_responses.pdf) | **Fig. A.1.** The eight telescopes' effective areas and angular errors. |
 | [`figC1_events_energy_ngc1068.pdf`](figures/paper/figC1_events_energy_ngc1068.pdf) | **Fig. C.1.** Events around NGC 1068 against measured energy, per telescope and sample: the source's, per flavor, and the backgrounds. |
 | [`figE1_cooling.pdf`](figures/paper/figE1_cooling.pdf) | **Fig. E.1.** How strongly a source without synchrotron cooling is excluded, against the true critical energy. |
@@ -49,8 +50,8 @@ data/              the numbers behind every figure (CSV)
 |---|---|
 | [`telescopes_one_at_a_time.pdf`](figures/flavor_at_earth/telescopes_one_at_a_time.pdf) | The telescopes added one at a time (68% regions): NGC 1068, the steady TXS 0506+056 and its 2014-15 flare. |
 | [`other_true_compositions.pdf`](figures/flavor_at_earth/other_true_compositions.pdf) | Sources whose true composition is muon-damped or neutron decay. |
-| [`flares_suppressed_below_30TeV.pdf`](figures/flavor_at_earth/flares_suppressed_below_30TeV.pdf) | As Fig. 4, for a flare whose spectrum is suppressed below 30 TeV. |
-| [`telescopes_and_thresholds_flare.pdf`](figures/flavor_at_earth/telescopes_and_thresholds_flare.pdf) | As Fig. 5, for the 2014-15 flare of TXS 0506+056. |
+| [`flares_suppressed_below_30TeV.pdf`](figures/flavor_at_earth/flares_suppressed_below_30TeV.pdf) | As Fig. 5, for a flare whose spectrum is suppressed below 30 TeV. |
+| [`telescopes_and_thresholds_flare.pdf`](figures/flavor_at_earth/telescopes_and_thresholds_flare.pdf) | As Fig. 6, for the 2014-15 flare of TXS 0506+056. |
 | [`icecube_turnon_ngc1068.pdf`](figures/flavor_at_earth/icecube_turnon_ngc1068.pdf) | NGC 1068 with the water telescopes selecting showers at least as well as IceCube does (HUNT keeps its own), next to their published selections. |
 | [`icecube_turnon_txs_steady.pdf`](figures/flavor_at_earth/icecube_turnon_txs_steady.pdf) | The same for the steady TXS 0506+056. |
 | [`icecube_turnon_seyferts.pdf`](figures/flavor_at_earth/icecube_turnon_seyferts.pdf) | The same for the four stacked Seyfert galaxies. |
@@ -94,11 +95,11 @@ data/              the numbers behind every figure (CSV)
 
 | File | What it draws |
 |---|---|
-| [`1_flavor_at_earth.ipynb`](notebooks/1_flavor_at_earth.ipynb) | The flavor triangles: Figs. 1, 3, 4, 5 and 6, and the triangles in `figures/flavor_at_earth/`. |
-| [`2_flavor_at_the_source.ipynb`](notebooks/2_flavor_at_the_source.ipynb) | The electron-neutrino fraction at the source and the magnetic field: Figs. 7, 8 and E.1, and `figures/flavor_at_the_source/`. |
+| [`1_flavor_at_earth.ipynb`](notebooks/1_flavor_at_earth.ipynb) | The flavor triangles: Figs. 1, 4, 5, 6 and 7, and the triangles in `figures/flavor_at_earth/`. |
+| [`2_flavor_at_the_source.ipynb`](notebooks/2_flavor_at_the_source.ipynb) | The electron-neutrino fraction at the source and the magnetic field: Figs. 8, 9 and E.1, and `figures/flavor_at_the_source/`. |
 | [`3_what_it_takes.ipynb`](notebooks/3_what_it_takes.ipynb) | Lower shower thresholds, more sources, brighter flares: Fig. F.1 and `figures/what_it_takes/`. |
 | [`4_robustness.ipynb`](notebooks/4_robustness.ipynb) | NGC 1068's spectrum, the modeling choices and IceCube's samples: Figs. F.2 and F.3, and `figures/robustness/`. |
-| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | Spectra, fluxes, the telescopes and the events: Figs. 2, A.1 and C.1, and `figures/inputs/`. |
+| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | The sources and the telescopes' sites, spectra, fluxes, the telescopes and the events: Figs. 2, 3, A.1 and C.1, and `figures/inputs/`. |
 
 ## Plotting code (`plotting/`)
 
@@ -108,6 +109,7 @@ data/              the numbers behind every figure (CSV)
 | [`data.py`](plotting/data.py) | Reading the CSV files in `data/`. |
 | [`style.py`](plotting/style.py) | Type sized for print, colors, legends, labels and axes. |
 | [`triangles.py`](plotting/triangles.py) | Flavor triangles: regions, markers, labels. |
+| [`schematic.py`](plotting/schematic.py) | The schematic of Fig. 2: the source icons, the globe and the layout. |
 | [`matplotlibrc`](plotting/matplotlibrc) | The figures' matplotlib style (Palatino through LaTeX). |
 
 ## Data (`data/`)
@@ -320,6 +322,15 @@ The weights of the population of flares.
 
 </details>
 
+### `data/maps/` (2 files)
+
+The telescopes' sites and the land outlines drawn in Fig. 2.
+
+| File | Description |
+|---|---|
+| [`telescope_sites.csv`](data/maps/telescope_sites.csv) | The telescopes' sites drawn in Fig. 2 (latitude north, longitude east, in degrees). |
+| [`ne_50m_land.geojson`](data/maps/ne_50m_land.geojson) | Natural Earth's 1:50m land polygons (naturalearthdata.com, public domain), from github.com/nvkelso/natural-earth-vector at commit 693f1142. |
+
 ### `data/source_nue_fraction/` (16 files)
 
 Δχ² against the electron-neutrino fraction at the source, and every interval on it.
@@ -349,7 +360,7 @@ The weights of the population of flares.
 
 ### `data/spectra/` (6 files)
 
-The sources' and the backgrounds' fluxes, and IceCube's measurements drawn in Fig. 2.
+The sources' and the backgrounds' fluxes, and IceCube's measurements drawn in Fig. 3.
 
 | File | Description |
 |---|---|

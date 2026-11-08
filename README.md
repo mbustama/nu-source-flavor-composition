@@ -35,7 +35,7 @@ data/              the numbers behind every figure (CSV)
 | [`fig05_telescopes_and_thresholds.pdf`](figures/paper/fig05_telescopes_and_thresholds.pdf) | **Fig. 5.** NGC 1068: the telescopes added one at a time against the water telescopes' shower threshold. |
 | [`fig06_stacks.pdf`](figures/paper/fig06_stacks.pdf) | **Fig. 6.** Four stacked Seyfert galaxies, and a population of TXS 0506+056-like flares. |
 | [`fig07_source_nue_fraction.pdf`](figures/paper/fig07_source_nue_fraction.pdf) | **Fig. 7.** The fraction of electron neutrinos made at the source, for sources that make no tau neutrinos. |
-| [`fig08_magnetic_field.pdf`](figures/paper/fig08_magnetic_field.pdf) | **Fig. 8.** How precisely the magnetic field in the source is measured, from the synchrotron cooling of pions and muons. |
+| [`fig08_magnetic_field.pdf`](figures/paper/fig08_magnetic_field.pdf) | **Fig. 8.** The magnetic field in the source recovered at 68% C.L. against the true field, from the synchrotron cooling of pions and muons. |
 | [`figA1_telescope_responses.pdf`](figures/paper/figA1_telescope_responses.pdf) | **Fig. A.1.** The eight telescopes' effective areas and angular errors. |
 | [`figC1_events_energy_ngc1068.pdf`](figures/paper/figC1_events_energy_ngc1068.pdf) | **Fig. C.1.** Events around NGC 1068 against measured energy, per telescope and sample: the source's, per flavor, and the backgrounds. |
 | [`figE1_cooling.pdf`](figures/paper/figE1_cooling.pdf) | **Fig. E.1.** How strongly a source without synchrotron cooling is excluded, against the true critical energy. |

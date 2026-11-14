@@ -243,6 +243,27 @@ def legend_below(fig, handles, ncol, pad_pt=6.0, **kw):
                       framealpha=1.0, **kw)
 
 
+
+def at_design_width(draw, design_w):
+    """Redraw a figure on the canvas whose saved width equals its design width.
+
+    draw(width) makes the figure on a canvas that wide. Text and its margins are fixed in inches, so the saved (tight)
+    width grows linearly with the canvas width: two trial drawings fix the canvas on which the saved width equals the
+    design width, and the type prints at the size plot_rc() sets.
+    """
+    pad = 2 * plt.rcParams['savefig.pad_inches']
+
+    def saved_w(w):
+        fig = draw(w)
+        fig.canvas.draw()
+        t = fig.get_tightbbox(fig.canvas.get_renderer()).width + pad
+        plt.close(fig)
+        return t
+
+    w0, w1 = design_w, 1.1 * design_w
+    t0, t1 = saved_w(w0), saved_w(w1)
+    return draw(w0 + (design_w - t0) * (w1 - w0) / (t1 - t0))
+
 def top_line(fig, axes, text, fs, pad_pt=6.0):
     """A line of text centred over the panels, just above their column titles."""
     fig.canvas.draw()

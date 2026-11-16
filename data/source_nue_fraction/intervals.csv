@@ -2,36 +2,36 @@
 group,row_label,telescopes,shower_thresholds,ci68_lo,ci68_hi,ci95_lo,ci95_hi
 NGC 1068,IceCube,icecube,published,0,1,0,1
 NGC 1068,Existing telescopes,icecube_arca_gvd,published,0,1,0,1
-NGC 1068,All eight,all_eight,published,0,0.7878464,0,1
+NGC 1068,All eight,all_eight,published,0,0.7921748,0,1
 NGC 1068,"Existing telescopes, best case",icecube_arca_gvd,icecube-turnon,0,1,0,1
-NGC 1068,"All eight, best case",all_eight,icecube-turnon,0,0.668924,0,0.9147531
+NGC 1068,"All eight, best case",all_eight,icecube-turnon,0,0.6735692,0,0.921579
 "TXS 0506+056, steady",IceCube,icecube,published,0,1,0,1
 "TXS 0506+056, steady",Existing telescopes,icecube_arca_gvd,published,0,1,0,1
-"TXS 0506+056, steady",All eight,all_eight,published,0,0.776297,0,1
+"TXS 0506+056, steady",All eight,all_eight,published,0,0.7769047,0,1
 "TXS 0506+056, steady","Existing telescopes, best case",icecube_arca_gvd,icecube-turnon,0,1,0,1
-"TXS 0506+056, steady","All eight, best case",all_eight,icecube-turnon,0,0.7746136,0,1
+"TXS 0506+056, steady","All eight, best case",all_eight,icecube-turnon,0,0.7752462,0,1
 "TXS 0506+056, 2014-15 flare",IceCube,icecube,published,0,1,0,1
 "TXS 0506+056, 2014-15 flare",Existing telescopes,icecube_arca_gvd,published,0,1,0,1
-"TXS 0506+056, 2014-15 flare",All eight,all_eight,published,0.06495365,0.5730055,0,0.7776441
+"TXS 0506+056, 2014-15 flare",All eight,all_eight,published,0.06326308,0.5742185,0,0.7795695
 "TXS 0506+056, 2014-15 flare","Existing telescopes, best case",icecube_arca_gvd,icecube-turnon,0,1,0,1
-"TXS 0506+056, 2014-15 flare","All eight, best case",all_eight,icecube-turnon,0.07387379,0.5659194,0,0.7653063
+"TXS 0506+056, 2014-15 flare","All eight, best case",all_eight,icecube-turnon,0.07240624,0.5669945,0,0.7670978
 "The flare, suppressed below 30 TeV",IceCube,icecube,published,0,1,0,1
-"The flare, suppressed below 30 TeV",Existing telescopes,icecube_arca_gvd,published,0,0.9821763,0,1
-"The flare, suppressed below 30 TeV",All eight,all_eight,published,0.1016904,0.5449611,0,0.7287792
-"The flare, suppressed below 30 TeV","Existing telescopes, best case",icecube_arca_gvd,icecube-turnon,0,0.9658894,0,1
-"The flare, suppressed below 30 TeV","All eight, best case",all_eight,icecube-turnon,0.1028687,0.5440235,0,0.7261353
+"The flare, suppressed below 30 TeV",Existing telescopes,icecube_arca_gvd,published,0,0.9825199,0,1
+"The flare, suppressed below 30 TeV",All eight,all_eight,published,0.09942527,0.546617,0,0.7315157
+"The flare, suppressed below 30 TeV","Existing telescopes, best case",icecube_arca_gvd,icecube-turnon,0,0.9662352,0,1
+"The flare, suppressed below 30 TeV","All eight, best case",all_eight,icecube-turnon,0.1007754,0.5454568,0,0.7283803
 Four Seyferts,Existing telescopes,icecube_arca_gvd,published,0,1,0,1
-Four Seyferts,All eight,all_eight,published,0.02485055,0.5836944,0,0.7828785
-Four Seyferts,"All eight, best case",all_eight,icecube-turnon,0.0722581,0.5503642,0,0.727264
-5 NGC 1068-like sources,All eight,all_eight,published,0.04734927,0.5638068,0,0.7468136
-5 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.1356486,0.5033671,0,0.6461261
-10 NGC 1068-like sources,All eight,all_eight,published,0.1370681,0.5019023,0,0.6426767
-10 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.1954388,0.4572845,0.04716813,0.5653593
-20 NGC 1068-like sources,All eight,all_eight,published,0.1970276,0.4555553,0.04994281,0.5619572
-20 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.2363504,0.4231086,0.1354253,0.5038325
-30 NGC 1068-like sources,All eight,all_eight,published,0.222662,0.4343419,0.105763,0.5240403
-30 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.2542852,0.4072535,0.1728715,0.4752373
-"TXS-like flares, unbroken",All eight,all_eight,published,0.2436597,0.4190697,0.1530141,0.4974921
-"TXS-like flares, unbroken, >= TXS only",All eight,all_eight,published,0.14245,0.5105865,0,0.6684274
-"TXS-like flares, suppressed",All eight,all_eight,published,0.2649254,0.4000714,0.1962709,0.4618573
-"TXS-like flares, suppressed, >= TXS only",All eight,all_eight,published,0.1624373,0.493604,0,0.6376756
+Four Seyferts,All eight,all_eight,published,0.02245747,0.5851397,0,0.7852283
+Four Seyferts,"All eight, best case",all_eight,icecube-turnon,0.06922616,0.5524353,0,0.7306382
+5 NGC 1068-like sources,All eight,all_eight,published,0.04331346,0.5661549,0,0.7506324
+5 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.1321697,0.5057866,0,0.6503208
+10 NGC 1068-like sources,All eight,all_eight,published,0.1345242,0.503633,0,0.6456496
+10 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.1931186,0.4593259,0.0417712,0.5686082
+20 NGC 1068-like sources,All eight,all_eight,published,0.1953526,0.456992,0.04602612,0.5642246
+20 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.2347961,0.4244117,0.1319662,0.5062711
+30 NGC 1068-like sources,All eight,all_eight,published,0.2211863,0.4355358,0.1026845,0.52598
+30 NGC 1068-like sources,"All eight, best case",all_eight,icecube-turnon,0.2530167,0.4083987,0.1701051,0.4774962
+"TXS-like flares, unbroken",All eight,all_eight,published,0.2432571,0.4193569,0.1522771,0.4980156
+"TXS-like flares, unbroken, >= TXS only",All eight,all_eight,published,0.1416737,0.5111627,0,0.6693902
+"TXS-like flares, suppressed",All eight,all_eight,published,0.2645675,0.4002596,0.1956523,0.4622652
+"TXS-like flares, suppressed, >= TXS only",All eight,all_eight,published,0.1612989,0.4944978,0,0.6391669

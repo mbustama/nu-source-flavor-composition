@@ -1,15 +1,15 @@
 # IceCube alone, built from different public samples: starting events (MESE: medium-energy starting events; HESE: high-energy starting events, above 60 TeV), with or without the through-going tracks of IceTracks DR2.
 # Delta chi^2 with which a true pion-decay source excludes a muon-damped source (0:1:0), a neutron-decay source (1:0:0) and any source that makes no tau neutrinos (f_tau,S = 0).
 source,icecube_version,icecube_version_label,vs_muon_damped,vs_neutron_decay,vs_no_nutau
-ngc1068,mese_dr2,MESE + DR2 (main),0.0005735975,0.00755216,1.355334e-05
-ngc1068,mese,MESE alone,0.0002120127,0.0006227737,9.128135e-06
-ngc1068,hese_dr2,HESE + DR2,8.669804e-07,3.681808e-05,3.206359e-06
-ngc1068,hese,HESE alone,1.86365e-06,2.62394e-06,2.349198e-06
-txs_steady,mese_dr2,MESE + DR2 (main),0.002390525,0.02202715,0.003458971
-txs_steady,mese,MESE alone,0.001242152,0.00584512,0.003472889
-txs_steady,hese_dr2,HESE + DR2,0.0006520629,0.007563201,0.003839575
-txs_steady,hese,HESE alone,0.0004285549,0.002368063,0.003931239
-txs_flare,mese_dr2,MESE + DR2 (main),0.0132017,0.1164891,0.009141306
-txs_flare,mese,MESE alone,0.004929568,0.018621,0.008703891
-txs_flare,hese_dr2,HESE + DR2,0.004590669,0.04441712,0.0130707
-txs_flare,hese,HESE alone,0.001991525,0.008345994,0.0131415
+ngc1068,mese_dr2,MESE + DR2 (main),0.0005704695,0.007518701,1.343501e-05
+ngc1068,mese,MESE alone,0.0002110213,0.000619948,9.084023e-06
+ngc1068,hese_dr2,HESE + DR2,8.652413e-07,3.661949e-05,3.064614e-06
+ngc1068,hese,HESE alone,1.844053e-06,1.440556e-06,2.345e-06
+txs_steady,mese_dr2,MESE + DR2 (main),0.002390349,0.02202578,0.003458414
+txs_steady,mese,MESE alone,0.001242156,0.005845035,0.003472283
+txs_steady,hese_dr2,HESE + DR2,0.0006513945,0.007563562,0.003812779
+txs_steady,hese,HESE alone,0.0004285598,0.002363371,0.00391847
+txs_flare,mese_dr2,MESE + DR2 (main),0.01320076,0.1164603,0.009139412
+txs_flare,mese,MESE alone,0.004929458,0.01862053,0.008701917
+txs_flare,hese_dr2,HESE + DR2,0.00459061,0.04433934,0.01305802
+txs_flare,hese,HESE alone,0.001991405,0.008343674,0.01313286

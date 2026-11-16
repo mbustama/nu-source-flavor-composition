@@ -1,68 +1,68 @@
 # Each alternative modeling choice made alone, all eight telescopes: Delta chi^2 with the alternative over Delta chi^2 of the main result, against muon damping and neutron decay.
 number,variant,label,source,ratio_vs_muon_damped,ratio_vs_neutron_decay
-1,dr2_ic79,IceTracks-DR2's up-going areas above 1 PeV with the 2010--11 season's energy dependence,ngc1068,0.9999923,0.9999836
-1,dr2_ic79,IceTracks-DR2's up-going areas above 1 PeV with the 2010--11 season's energy dependence,txs_steady,0.993336,0.9913714
-1,dr2_ic79,IceTracks-DR2's up-going areas above 1 PeV with the 2010--11 season's energy dependence,txs_flare,0.9969474,0.9965106
-2,mese_llh_psf,"IceCube's shower pointing from its improved likelihood reconstruction, above 50 TeV",ngc1068,1.00008,1.000021
-2,mese_llh_psf,"IceCube's shower pointing from its improved likelihood reconstruction, above 50 TeV",txs_steady,1.001885,1.001684
-2,mese_llh_psf,"IceCube's shower pointing from its improved likelihood reconstruction, above 50 TeV",txs_flare,1.001061,1.00092
-3,mese_upper,MESE's tabulated energies read as upper bin edges,ngc1068,1.007041,1.007371
-3,mese_upper,MESE's tabulated energies read as upper bin edges,txs_steady,0.9828626,0.9848408
-3,mese_upper,MESE's tabulated energies read as upper bin edges,txs_flare,0.9986582,0.9993077
+1,dr2_ic79,IceTracks-DR2's up-going areas above 1 PeV with the 2010--11 season's energy dependence,ngc1068,0.9999921,0.9999825
+1,dr2_ic79,IceTracks-DR2's up-going areas above 1 PeV with the 2010--11 season's energy dependence,txs_steady,0.9933164,0.9913664
+1,dr2_ic79,IceTracks-DR2's up-going areas above 1 PeV with the 2010--11 season's energy dependence,txs_flare,0.9970508,0.9966095
+2,mese_llh_psf,"IceCube's shower pointing from its improved likelihood reconstruction, above 50 TeV",ngc1068,1.000092,1.000013
+2,mese_llh_psf,"IceCube's shower pointing from its improved likelihood reconstruction, above 50 TeV",txs_steady,1.001893,1.001814
+2,mese_llh_psf,"IceCube's shower pointing from its improved likelihood reconstruction, above 50 TeV",txs_flare,1.001178,1.000956
+3,mese_upper,MESE's tabulated energies read as upper bin edges,ngc1068,1.00735,1.007626
+3,mese_upper,MESE's tabulated energies read as upper bin edges,txs_steady,0.9828351,0.9847699
+3,mese_upper,MESE's tabulated energies read as upper bin edges,txs_flare,0.9991866,0.9993016
 4,physveto,Physical treatment of stopped muons in IceCube's self-veto,ngc1068,1.000006,1.000003
-4,physveto,Physical treatment of stopped muons in IceCube's self-veto,txs_steady,0.9999986,1.000001
-4,physveto,Physical treatment of stopped muons in IceCube's self-veto,txs_flare,0.9999995,0.9999989
-5,ourconv,Our calculation of IceCube's own conventional background,ngc1068,1.001456,1.001257
-5,ourconv,Our calculation of IceCube's own conventional background,txs_steady,0.9987721,0.9987707
-5,ourconv,Our calculation of IceCube's own conventional background,txs_flare,1.002976,1.002283
-6,overlap,MESE's $\nu_\mu$ CC and 17.4\% of its $\nu_\tau$ CC cascades removed (overlap with tracks),ngc1068,1.00017,1.000066
-6,overlap,MESE's $\nu_\mu$ CC and 17.4\% of its $\nu_\tau$ CC cascades removed (overlap with tracks),txs_steady,0.9999717,1.000062
-6,overlap,MESE's $\nu_\mu$ CC and 17.4\% of its $\nu_\tau$ CC cascades removed (overlap with tracks),txs_flare,1.00064,1.000319
-7,muons_x3,Atmospheric muons in showers $\times3$,ngc1068,0.9941339,0.9958313
-7,muons_x3,Atmospheric muons in showers $\times3$,txs_steady,0.9885483,0.9925171
-7,muons_x3,Atmospheric muons in showers $\times3$,txs_flare,0.9974136,0.9983505
-7,muons_x0.33,Atmospheric muons in showers $\times1/3$,ngc1068,1.002089,1.001473
-7,muons_x0.33,Atmospheric muons in showers $\times1/3$,txs_steady,1.00424,1.002665
-7,muons_x0.33,Atmospheric muons in showers $\times1/3$,txs_flare,1.000542,0.9999391
-8,no_dc,No double cascades,ngc1068,0.9995875,0.9991785
-8,no_dc,No double cascades,txs_steady,0.9955483,0.9968978
-8,no_dc,No double cascades,txs_flare,0.9978124,0.9975731
-9,pone_v0.663,P-ONE's shower volume 0.663 km$^3$,ngc1068,1.011107,1.009891
-9,pone_v0.663,P-ONE's shower volume 0.663 km$^3$,txs_steady,1.007907,1.007038
-9,pone_v0.663,P-ONE's shower volume 0.663 km$^3$,txs_flare,1.007471,1.007313
-9,pone_v0.185,P-ONE's shower volume 0.185 km$^3$,ngc1068,0.993237,0.9939371
-9,pone_v0.185,P-ONE's shower volume 0.185 km$^3$,txs_steady,0.9951909,0.9956973
-9,pone_v0.185,P-ONE's shower volume 0.185 km$^3$,txs_flare,0.9954484,0.9955161
-10,pone_trk_x0.5,P-ONE's track area $\times0.5$,ngc1068,0.9994613,0.9982588
-10,pone_trk_x0.5,P-ONE's track area $\times0.5$,txs_steady,0.9988453,0.9976416
-10,pone_trk_x0.5,P-ONE's track area $\times0.5$,txs_flare,0.9987256,0.9978771
-11,trident_sum,TRIDENT's areas read as the $\nu + \bar\nu$ sum,ngc1068,0.9063217,0.8845372
-11,trident_sum,TRIDENT's areas read as the $\nu + \bar\nu$ sum,txs_steady,0.9628862,0.960467
-11,trident_sum,TRIDENT's areas read as the $\nu + \bar\nu$ sum,txs_flare,0.9533521,0.9478925
-12,trident_nastro,TRIDENT's tracks from its first proposal,ngc1068,1.015517,1.046934
-12,trident_nastro,TRIDENT's tracks from its first proposal,txs_steady,1.003966,1.010867
-12,trident_nastro,TRIDENT's tracks from its first proposal,txs_flare,1.00951,1.02022
-13,trident_arcashape,TRIDENT's pointing with KM3NeT/ARCA's shape,ngc1068,0.9578074,0.9540475
-13,trident_arcashape,TRIDENT's pointing with KM3NeT/ARCA's shape,txs_steady,0.998639,0.9991017
-13,trident_arcashape,TRIDENT's pointing with KM3NeT/ARCA's shape,txs_flare,1.00163,1.00445
-14,neon_lower,NEON's lower track-area panel ($\times2$),ngc1068,1.004775,1.01813
-14,neon_lower,NEON's lower track-area panel ($\times2$),txs_steady,1.004844,1.013662
-14,neon_lower,NEON's lower track-area panel ($\times2$),txs_flare,1.012279,1.023975
-15,hunt_dr2zen,HUNT's tracks with IceTracks-DR2's zenith dependence,ngc1068,0.9993054,0.9984054
-15,hunt_dr2zen,HUNT's tracks with IceTracks-DR2's zenith dependence,txs_steady,1.00121,1.000866
-15,hunt_dr2zen,HUNT's tracks with IceTracks-DR2's zenith dependence,txs_flare,0.9994384,0.9986858
-16,water_psf,P-ONE's and HUNT's shower pointing from TRIDENT's,ngc1068,0.5808793,0.6703403
-16,water_psf,P-ONE's and HUNT's shower pointing from TRIDENT's,txs_steady,0.7837064,0.7959008
-16,water_psf,P-ONE's and HUNT's shower pointing from TRIDENT's,txs_flare,0.8332537,0.8747974
-17,gen2_increment,IceCube-Gen2's track area as IceTracks-DR2's plus the design report's increment,ngc1068,0.9982628,0.9928451
-17,gen2_increment,IceCube-Gen2's track area as IceTracks-DR2's plus the design report's increment,txs_steady,0.9908698,0.9835907
-17,gen2_increment,IceCube-Gen2's track area as IceTracks-DR2's plus the design report's increment,txs_flare,0.9924028,0.9876347
-18,gen2_200tev,IceCube-Gen2's new-string showers fully efficient from 200 TeV,ngc1068,0.9903603,0.9919544
-18,gen2_200tev,IceCube-Gen2's new-string showers fully efficient from 200 TeV,txs_steady,0.9825832,0.9831223
-18,gen2_200tev,IceCube-Gen2's new-string showers fully efficient from 200 TeV,txs_flare,0.9584347,0.9809573
-19,gen2_projection,IceCube-Gen2's pointing as in the design report's projections,ngc1068,1.000799,1.001096
-19,gen2_projection,IceCube-Gen2's pointing as in the design report's projections,txs_steady,0.9989053,1.004181
-19,gen2_projection,IceCube-Gen2's pointing as in the design report's projections,txs_flare,0.9986368,0.9999255
-16a,ice_psf,P-ONE's and HUNT's shower pointing from IceCube's,ngc1068,0.4582883,0.5398169
-16a,ice_psf,P-ONE's and HUNT's shower pointing from IceCube's,txs_steady,0.4650868,0.4946423
-16a,ice_psf,P-ONE's and HUNT's shower pointing from IceCube's,txs_flare,0.6536695,0.7058862
+4,physveto,Physical treatment of stopped muons in IceCube's self-veto,txs_steady,0.9999989,1.000001
+4,physveto,Physical treatment of stopped muons in IceCube's self-veto,txs_flare,0.9999997,0.999999
+5,ourconv,Our calculation of IceCube's own conventional background,ngc1068,1.001197,1.001088
+5,ourconv,Our calculation of IceCube's own conventional background,txs_steady,0.9987186,0.9987098
+5,ourconv,Our calculation of IceCube's own conventional background,txs_flare,1.003024,1.002072
+6,overlap,MESE's $\nu_\mu$ CC and 17.4\% of its $\nu_\tau$ CC cascades removed (overlap with tracks),ngc1068,1.000179,1.000062
+6,overlap,MESE's $\nu_\mu$ CC and 17.4\% of its $\nu_\tau$ CC cascades removed (overlap with tracks),txs_steady,0.9999452,1.000003
+6,overlap,MESE's $\nu_\mu$ CC and 17.4\% of its $\nu_\tau$ CC cascades removed (overlap with tracks),txs_flare,1.000679,1.000301
+7,muons_x3,Atmospheric muons in showers $\times3$,ngc1068,0.9945324,0.9961843
+7,muons_x3,Atmospheric muons in showers $\times3$,txs_steady,0.9886326,0.9926324
+7,muons_x3,Atmospheric muons in showers $\times3$,txs_flare,0.9987978,0.9991876
+7,muons_x0.33,Atmospheric muons in showers $\times1/3$,ngc1068,1.001852,1.001285
+7,muons_x0.33,Atmospheric muons in showers $\times1/3$,txs_steady,1.004207,1.002666
+7,muons_x0.33,Atmospheric muons in showers $\times1/3$,txs_flare,1.00041,1.000273
+8,no_dc,No double cascades,ngc1068,0.9996463,0.9991384
+8,no_dc,No double cascades,txs_steady,0.9955475,0.9969061
+8,no_dc,No double cascades,txs_flare,0.9977975,0.9976387
+9,pone_v0.663,P-ONE's shower volume 0.663 km$^3$,ngc1068,1.011071,1.009888
+9,pone_v0.663,P-ONE's shower volume 0.663 km$^3$,txs_steady,1.0079,1.007046
+9,pone_v0.663,P-ONE's shower volume 0.663 km$^3$,txs_flare,1.007533,1.007358
+9,pone_v0.185,P-ONE's shower volume 0.185 km$^3$,ngc1068,0.9932591,0.9939391
+9,pone_v0.185,P-ONE's shower volume 0.185 km$^3$,txs_steady,0.9951951,0.9956916
+9,pone_v0.185,P-ONE's shower volume 0.185 km$^3$,txs_flare,0.9954104,0.9954886
+10,pone_trk_x0.5,P-ONE's track area $\times0.5$,ngc1068,0.9994632,0.9982696
+10,pone_trk_x0.5,P-ONE's track area $\times0.5$,txs_steady,0.9988368,0.9976303
+10,pone_trk_x0.5,P-ONE's track area $\times0.5$,txs_flare,0.9987418,0.997897
+11,trident_sum,TRIDENT's areas read as the $\nu + \bar\nu$ sum,ngc1068,0.9073912,0.8858362
+11,trident_sum,TRIDENT's areas read as the $\nu + \bar\nu$ sum,txs_steady,0.9628395,0.9602757
+11,trident_sum,TRIDENT's areas read as the $\nu + \bar\nu$ sum,txs_flare,0.9523099,0.9477086
+12,trident_nastro,TRIDENT's tracks from its first proposal,ngc1068,1.015599,1.046923
+12,trident_nastro,TRIDENT's tracks from its first proposal,txs_steady,1.003991,1.010924
+12,trident_nastro,TRIDENT's tracks from its first proposal,txs_flare,1.009344,1.02016
+13,trident_arcashape,TRIDENT's pointing with KM3NeT/ARCA's shape,ngc1068,0.9585479,0.9546091
+13,trident_arcashape,TRIDENT's pointing with KM3NeT/ARCA's shape,txs_steady,0.998658,0.9991299
+13,trident_arcashape,TRIDENT's pointing with KM3NeT/ARCA's shape,txs_flare,1.001393,1.004368
+14,neon_lower,NEON's lower track-area panel ($\times2$),ngc1068,1.004714,1.018038
+14,neon_lower,NEON's lower track-area panel ($\times2$),txs_steady,1.004879,1.013744
+14,neon_lower,NEON's lower track-area panel ($\times2$),txs_flare,1.01213,1.023946
+15,hunt_dr2zen,HUNT's tracks with IceTracks-DR2's zenith dependence,ngc1068,0.999317,0.9984256
+15,hunt_dr2zen,HUNT's tracks with IceTracks-DR2's zenith dependence,txs_steady,1.001222,1.000876
+15,hunt_dr2zen,HUNT's tracks with IceTracks-DR2's zenith dependence,txs_flare,0.9994226,0.9986725
+16,water_psf,P-ONE's and HUNT's shower pointing from TRIDENT's,ngc1068,0.579038,0.6680396
+16,water_psf,P-ONE's and HUNT's shower pointing from TRIDENT's,txs_steady,0.7841217,0.7964411
+16,water_psf,P-ONE's and HUNT's shower pointing from TRIDENT's,txs_flare,0.8341008,0.8746162
+17,gen2_increment,IceCube-Gen2's track area as IceTracks-DR2's plus the design report's increment,ngc1068,0.9982881,0.9929129
+17,gen2_increment,IceCube-Gen2's track area as IceTracks-DR2's plus the design report's increment,txs_steady,0.9907982,0.9835109
+17,gen2_increment,IceCube-Gen2's track area as IceTracks-DR2's plus the design report's increment,txs_flare,0.9925456,0.9878006
+18,gen2_200tev,IceCube-Gen2's new-string showers fully efficient from 200 TeV,ngc1068,0.9901044,0.9920468
+18,gen2_200tev,IceCube-Gen2's new-string showers fully efficient from 200 TeV,txs_steady,0.9792344,0.983149
+18,gen2_200tev,IceCube-Gen2's new-string showers fully efficient from 200 TeV,txs_flare,0.9625029,0.9865088
+19,gen2_projection,IceCube-Gen2's pointing as in the design report's projections,ngc1068,1.000815,1.001267
+19,gen2_projection,IceCube-Gen2's pointing as in the design report's projections,txs_steady,0.998906,1.004224
+19,gen2_projection,IceCube-Gen2's pointing as in the design report's projections,txs_flare,0.9987473,1.000119
+16a,ice_psf,P-ONE's and HUNT's shower pointing from IceCube's,ngc1068,0.4560259,0.5370587
+16a,ice_psf,P-ONE's and HUNT's shower pointing from IceCube's,txs_steady,0.465068,0.4942677
+16a,ice_psf,P-ONE's and HUNT's shower pointing from IceCube's,txs_flare,0.6536983,0.7045058

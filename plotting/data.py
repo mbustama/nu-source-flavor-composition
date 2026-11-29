@@ -35,7 +35,8 @@ def rows(relpath):
         return list(csv.DictReader(line for line in f if not line.startswith('#')))
 
 
-def triangle(source, telescopes, thresholds='published', truth='pion-decay', spectrum='power-law', ec_TeV=None):
+def triangle(source, telescopes, thresholds='published', truth='pion-decay', spectrum='power-law', ec_TeV=None,
+             b_gauss=None):
     """The Delta chi^2 grid of one flavor triangle: (points, dchi2), points an (n, 3) array of (f_e, f_mu, f_tau).
 
     source:      e.g. 'ngc1068', 'txs_steady', 'txs_flare', 'txs_flare_x10_1d', 'seyferts', 'flare_population'
@@ -44,6 +45,7 @@ def triangle(source, telescopes, thresholds='published', truth='pion-decay', spe
     truth:       the true composition at the source, 'pion-decay', 'muon-damped' or 'neutron-decay'
     spectrum:    NGC 1068's spectrum: 'power-law', 'cutoff', 'disk-corona' or 'torus-wind'
     ec_TeV:      for a source whose pions and muons cool, the critical energy in TeV (3.2 or 32)
+    b_gauss:     for the 2014-15 flare cooled in a magnetic field, the field in gauss (1e4, 1e5 or 1e6)
     data/flavor_triangles/index.csv lists every file and what it holds.
     """
     if telescopes == 'icecube' and thresholds.startswith('lower'):
@@ -53,7 +55,9 @@ def triangle(source, telescopes, thresholds='published', truth='pion-decay', spe
         parts.append(f'true-{truth}')
     if spectrum != 'power-law':
         parts.append(f'spectrum-{spectrum}')
-    if ec_TeV is not None:
+    if b_gauss is not None:
+        parts.append(f'B-1e{int(round(np.log10(b_gauss)))}G')
+    elif ec_TeV is not None:
         parts.append(f'Ec-{ec_TeV:.2g}TeV')
     t = table('flavor_triangles/' + '__'.join(parts) + '.csv')
     return np.c_[t['f_e'], t['f_mu'], t['f_tau']], t['delta_chi2']

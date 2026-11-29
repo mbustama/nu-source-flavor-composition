@@ -1,59 +1,59 @@
 # Every water telescope's published shower selection moved down in energy by one factor (HUNT kept at its 10 TeV floor); threshold_TeV is KM3NeT/ARCA's half-efficiency deposited energy for horizontal showers (published: 6.9 TeV).
 # Delta chi^2 with which a true pion-decay source excludes a muon-damped source (0:1:0), a neutron-decay source (1:0:0) and any source that makes no tau neutrinos (f_tau,S = 0).
 source,telescopes,systematics,threshold_TeV,vs_muon_damped,vs_neutron_decay,vs_no_nutau
-ngc1068,all_eight,statistics only,1.37916,1.508879,14.60238,0.1927509
-ngc1068,all_eight,statistics only,1.72395,1.279297,12.36268,0.1643551
-ngc1068,all_eight,statistics only,2.275614,1.019347,9.823371,0.1395769
-ngc1068,all_eight,statistics only,3.10311,0.6673534,6.57292,0.07256196
-ngc1068,all_eight,statistics only,4.13748,0.4510418,4.59407,0.02207342
-ngc1068,all_eight,statistics only,5.51664,0.3323305,3.437174,0.005529026
-ngc1068,all_eight,statistics only,6.8958,0.2821655,2.923796,0.003911236
-ngc1068,all_eight,all,1.37916,1.436866,13.29577,0.1732637
-ngc1068,all_eight,all,1.72395,1.224424,11.37377,0.1539853
-ngc1068,all_eight,all,2.275614,0.9792496,9.120543,0.1381527
-ngc1068,all_eight,all,3.10311,0.6365645,6.125768,0.07213607
-ngc1068,all_eight,all,4.13748,0.4260104,4.272765,0.02220604
-ngc1068,all_eight,all,5.51664,0.3111162,3.155106,0.005526022
-ngc1068,all_eight,all,6.8958,0.2624964,2.650309,0.003880134
-ngc1068,icecube_arca_gvd,statistics only,1.37916,0.4836004,2.664691,0.01857629
-ngc1068,icecube_arca_gvd,statistics only,1.72395,0.4558913,2.561105,0.01216972
-ngc1068,icecube_arca_gvd,statistics only,2.275614,0.3961294,2.34218,0.007854206
-ngc1068,icecube_arca_gvd,statistics only,3.10311,0.2073698,1.452798,0.006159351
-ngc1068,icecube_arca_gvd,statistics only,4.13748,0.08862924,0.743366,0.00244635
-ngc1068,icecube_arca_gvd,statistics only,5.51664,0.03452766,0.3318534,0.0008591095
-ngc1068,icecube_arca_gvd,statistics only,6.8958,0.01892807,0.1939425,0.0009314821
-ngc1068,icecube_arca_gvd,all,1.37916,0.4360001,2.461103,0.01604003
-ngc1068,icecube_arca_gvd,all,1.72395,0.4172521,2.363842,0.01059213
-ngc1068,icecube_arca_gvd,all,2.275614,0.3652092,2.142091,0.007323805
-ngc1068,icecube_arca_gvd,all,3.10311,0.1869574,1.164812,0.005486986
-ngc1068,icecube_arca_gvd,all,4.13748,0.08103432,0.67159,0.002235545
-ngc1068,icecube_arca_gvd,all,5.51664,0.03068892,0.2965238,0.000822864
-ngc1068,icecube_arca_gvd,all,6.8958,0.01643137,0.1696563,0.0008779534
-txs_flare,all_eight,statistics only,1.37916,2.182246,14.20921,0.7544328
-txs_flare,all_eight,statistics only,1.72395,2.163329,14.10327,0.7544404
-txs_flare,all_eight,statistics only,2.275614,2.127692,13.90025,0.7474401
-txs_flare,all_eight,statistics only,3.10311,2.049565,13.44774,0.7009089
-txs_flare,all_eight,statistics only,4.13748,1.987915,13.07108,0.6801503
-txs_flare,all_eight,statistics only,5.51664,1.934471,12.71871,0.6742932
-txs_flare,all_eight,statistics only,6.8958,1.895949,12.45719,0.6723471
-txs_flare,all_eight,all,1.37916,1.75932,11.79159,0.7094336
-txs_flare,all_eight,all,1.72395,1.739928,11.66046,0.7090683
-txs_flare,all_eight,all,2.275614,1.704466,11.42613,0.701351
-txs_flare,all_eight,all,3.10311,1.628766,10.83264,0.6569034
-txs_flare,all_eight,all,4.13748,1.572326,10.49558,0.635294
-txs_flare,all_eight,all,5.51664,1.521882,10.15839,0.6289328
-txs_flare,all_eight,all,6.8958,1.48627,9.908541,0.6267522
-txs_flare,icecube_arca_gvd,statistics only,1.37916,0.2505642,1.490032,0.09403059
-txs_flare,icecube_arca_gvd,statistics only,1.72395,0.2445085,1.468001,0.09449507
-txs_flare,icecube_arca_gvd,statistics only,2.275614,0.2289851,1.408773,0.09444711
-txs_flare,icecube_arca_gvd,statistics only,3.10311,0.1785614,1.179626,0.07612118
-txs_flare,icecube_arca_gvd,statistics only,4.13748,0.1454434,0.9989827,0.06832546
-txs_flare,icecube_arca_gvd,statistics only,5.51664,0.1250024,0.8646523,0.06700661
-txs_flare,icecube_arca_gvd,statistics only,6.8958,0.1143861,0.7871397,0.06676437
-txs_flare,icecube_arca_gvd,all,1.37916,0.2041701,1.300346,0.0926434
-txs_flare,icecube_arca_gvd,all,1.72395,0.1999135,1.287439,0.09304861
-txs_flare,icecube_arca_gvd,all,2.275614,0.1884373,1.243645,0.0926597
-txs_flare,icecube_arca_gvd,all,3.10311,0.1504108,1.043408,0.07571421
-txs_flare,icecube_arca_gvd,all,4.13748,0.1248743,0.8967652,0.0678338
-txs_flare,icecube_arca_gvd,all,5.51664,0.1086693,0.7803815,0.06655461
-txs_flare,icecube_arca_gvd,all,6.8958,0.1002263,0.7125892,0.06632725
+ngc1068,all_eight,statistics only,1.37916,1.509831,14.62748,0.1927283
+ngc1068,all_eight,statistics only,1.72395,1.280323,12.39565,0.1643197
+ngc1068,all_eight,statistics only,2.275614,1.020326,9.859497,0.1395318
+ngc1068,all_eight,statistics only,3.10311,0.6681086,6.602883,0.07249923
+ngc1068,all_eight,statistics only,4.13748,0.4516105,4.618149,0.02208348
+ngc1068,all_eight,statistics only,5.51664,0.3327713,3.456857,0.005525038
+ngc1068,all_eight,statistics only,6.8958,0.2825404,2.94106,0.00390652
+ngc1068,all_eight,all,1.37916,1.438302,13.32943,0.1732015
+ngc1068,all_eight,all,1.72395,1.225842,11.41298,0.1539108
+ngc1068,all_eight,all,2.275614,0.9805196,9.160527,0.1380831
+ngc1068,all_eight,all,3.10311,0.6375012,6.157531,0.0720714
+ngc1068,all_eight,all,4.13748,0.4266863,4.296605,0.02222326
+ngc1068,all_eight,all,5.51664,0.3116293,3.173386,0.005525334
+ngc1068,all_eight,all,6.8958,0.2629219,2.665488,0.003878047
+ngc1068,icecube_arca_gvd,statistics only,1.37916,0.4853319,2.708868,0.01857913
+ngc1068,icecube_arca_gvd,statistics only,1.72395,0.4574377,2.602567,0.01216745
+ngc1068,icecube_arca_gvd,statistics only,2.275614,0.3973313,2.377523,0.007848218
+ngc1068,icecube_arca_gvd,statistics only,3.10311,0.2078371,1.468573,0.006156019
+ngc1068,icecube_arca_gvd,statistics only,4.13748,0.08876435,0.7487706,0.002442582
+ngc1068,icecube_arca_gvd,statistics only,5.51664,0.03456048,0.3334498,0.0008583715
+ngc1068,icecube_arca_gvd,statistics only,6.8958,0.01894015,0.1946321,0.0009305436
+ngc1068,icecube_arca_gvd,all,1.37916,0.4371361,2.496366,0.01604884
+ngc1068,icecube_arca_gvd,all,1.72395,0.4183764,2.398741,0.01059117
+ngc1068,icecube_arca_gvd,all,2.275614,0.3662069,2.173217,0.007320611
+ngc1068,icecube_arca_gvd,all,3.10311,0.1873612,1.174329,0.005483266
+ngc1068,icecube_arca_gvd,all,4.13748,0.0811724,0.6763808,0.002233021
+ngc1068,icecube_arca_gvd,all,5.51664,0.03072719,0.2979828,0.0008231092
+ngc1068,icecube_arca_gvd,all,6.8958,0.01644723,0.1702768,0.000878039
+txs_flare,all_eight,statistics only,1.37916,2.18275,14.21439,0.7545051
+txs_flare,all_eight,statistics only,1.72395,2.163853,14.10835,0.7545045
+txs_flare,all_eight,statistics only,2.275614,2.12825,13.90526,0.7475202
+txs_flare,all_eight,statistics only,3.10311,2.050199,13.45295,0.7011235
+txs_flare,all_eight,statistics only,4.13748,1.988617,13.07678,0.6804224
+txs_flare,all_eight,statistics only,5.51664,1.935238,12.72507,0.6745709
+txs_flare,all_eight,statistics only,6.8958,1.896762,12.46409,0.6726109
+txs_flare,all_eight,all,1.37916,1.759204,11.79407,0.7095122
+txs_flare,all_eight,all,1.72395,1.739814,11.66274,0.7091471
+txs_flare,all_eight,all,2.275614,1.704367,11.42822,0.7014506
+txs_flare,all_eight,all,3.10311,1.628715,10.83467,0.6571058
+txs_flare,all_eight,all,4.13748,1.572324,10.49799,0.6355499
+txs_flare,all_eight,all,5.51664,1.521929,10.16131,0.6291915
+txs_flare,all_eight,all,6.8958,1.486352,9.911932,0.6269962
+txs_flare,icecube_arca_gvd,statistics only,1.37916,0.2506454,1.491799,0.09398065
+txs_flare,icecube_arca_gvd,statistics only,1.72395,0.244587,1.46966,0.09444804
+txs_flare,icecube_arca_gvd,statistics only,2.275614,0.2290604,1.410205,0.09440067
+txs_flare,icecube_arca_gvd,statistics only,3.10311,0.1786476,1.180651,0.07611789
+txs_flare,icecube_arca_gvd,statistics only,4.13748,0.1455473,1.000062,0.06835474
+txs_flare,icecube_arca_gvd,statistics only,5.51664,0.1251206,0.8659123,0.06710325
+txs_flare,icecube_arca_gvd,statistics only,6.8958,0.1145108,0.7885107,0.06684067
+txs_flare,icecube_arca_gvd,all,1.37916,0.204278,1.30261,0.09260525
+txs_flare,icecube_arca_gvd,all,1.72395,0.2000142,1.28963,0.09299831
+txs_flare,icecube_arca_gvd,all,2.275614,0.188523,1.245625,0.09261178
+txs_flare,icecube_arca_gvd,all,3.10311,0.1504718,1.044787,0.07571312
+txs_flare,icecube_arca_gvd,all,4.13748,0.1249325,0.8980352,0.06786552
+txs_flare,icecube_arca_gvd,all,5.51664,0.1087329,0.7817049,0.06659582
+txs_flare,icecube_arca_gvd,all,6.8958,0.1002942,0.7139652,0.06636725

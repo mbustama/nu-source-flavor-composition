@@ -1,15 +1,15 @@
 # IceCube alone, built from different public samples: starting events (MESE: medium-energy starting events; HESE: high-energy starting events, above 60 TeV), with or without the through-going tracks of IceTracks DR2.
 # Delta chi^2 with which a true pion-decay source excludes a muon-damped source (0:1:0), a neutron-decay source (1:0:0) and any source that makes no tau neutrinos (f_tau,S = 0).
 source,icecube_version,icecube_version_label,vs_muon_damped,vs_neutron_decay,vs_no_nutau
-ngc1068,mese_dr2,MESE + DR2 (main),0.0005704695,0.007518701,1.343501e-05
-ngc1068,mese,MESE alone,0.0002110213,0.000619948,9.084023e-06
-ngc1068,hese_dr2,HESE + DR2,8.652413e-07,3.661949e-05,3.064614e-06
-ngc1068,hese,HESE alone,1.844053e-06,1.440556e-06,2.345e-06
-txs_steady,mese_dr2,MESE + DR2 (main),0.002390349,0.02202578,0.003458414
-txs_steady,mese,MESE alone,0.001242156,0.005845035,0.003472283
-txs_steady,hese_dr2,HESE + DR2,0.0006513945,0.007563562,0.003812779
-txs_steady,hese,HESE alone,0.0004285598,0.002363371,0.00391847
-txs_flare,mese_dr2,MESE + DR2 (main),0.01320076,0.1164603,0.009139412
+ngc1068,mese_dr2,MESE + DR2 (main),0.0005704415,0.007523858,1.332018e-05
+ngc1068,mese,MESE alone,0.0002110242,0.0006199563,9.083994e-06
+ngc1068,hese_dr2,HESE + DR2,9.014752e-07,3.649146e-05,2.897413e-06
+ngc1068,hese,HESE alone,1.845282e-06,1.440243e-06,2.342066e-06
+txs_steady,mese_dr2,MESE + DR2 (main),0.00247404,0.02277863,0.003580685
+txs_steady,mese,MESE alone,0.001283144,0.006024803,0.003589687
+txs_steady,hese_dr2,HESE + DR2,0.0006776731,0.007864447,0.003957104
+txs_steady,hese,HESE alone,0.0004451684,0.002449293,0.004061754
+txs_flare,mese_dr2,MESE + DR2 (main),0.01320573,0.1165425,0.009157588
 txs_flare,mese,MESE alone,0.004929458,0.01862053,0.008701917
-txs_flare,hese_dr2,HESE + DR2,0.00459061,0.04433934,0.01305802
+txs_flare,hese_dr2,HESE + DR2,0.004592151,0.044393,0.01306047
 txs_flare,hese,HESE alone,0.001991405,0.008343674,0.01313286

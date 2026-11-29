@@ -58,6 +58,9 @@ txs_flare__all_eight__lower-1.4TeV.csv,txs_flare,all_eight,lower-1.4TeV,"pion de
 txs_flare__all_eight__lower-2.3TeV.csv,txs_flare,all_eight,lower-2.3TeV,"pion decay, (1:2:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
 txs_flare__all_eight__lower-4.1TeV.csv,txs_flare,all_eight,lower-4.1TeV,"pion decay, (1:2:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
 txs_flare__all_eight__published.csv,txs_flare,all_eight,published,"pion decay, (1:2:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
+txs_flare__all_eight__published__B-1e4G.csv,txs_flare,all_eight,published,"pion decay, (1:2:0)",power law,196.5,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
+txs_flare__all_eight__published__B-1e5G.csv,txs_flare,all_eight,published,"pion decay, (1:2:0)",power law,19.65,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
+txs_flare__all_eight__published__B-1e6G.csv,txs_flare,all_eight,published,"pion decay, (1:2:0)",power law,1.965,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
 txs_flare__all_eight__published__Ec-3.2TeV.csv,txs_flare,all_eight,published,"pion decay, (1:2:0)",power law,3.2,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
 txs_flare__all_eight__published__Ec-32TeV.csv,txs_flare,all_eight,published,"pion decay, (1:2:0)",power law,32,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
 txs_flare__all_eight__published__true-muon-damped.csv,txs_flare,all_eight,published,"muon damped, (0:1:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2
@@ -73,6 +76,9 @@ txs_flare__icecube_arca_gvd__lower-1.4TeV.csv,txs_flare,icecube_arca_gvd,lower-1
 txs_flare__icecube_arca_gvd__lower-2.3TeV.csv,txs_flare,icecube_arca_gvd,lower-2.3TeV,"pion decay, (1:2:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
 txs_flare__icecube_arca_gvd__lower-4.1TeV.csv,txs_flare,icecube_arca_gvd,lower-4.1TeV,"pion decay, (1:2:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
 txs_flare__icecube_arca_gvd__published.csv,txs_flare,icecube_arca_gvd,published,"pion decay, (1:2:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
+txs_flare__icecube_arca_gvd__published__B-1e4G.csv,txs_flare,icecube_arca_gvd,published,"pion decay, (1:2:0)",power law,196.5,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
+txs_flare__icecube_arca_gvd__published__B-1e5G.csv,txs_flare,icecube_arca_gvd,published,"pion decay, (1:2:0)",power law,19.65,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
+txs_flare__icecube_arca_gvd__published__B-1e6G.csv,txs_flare,icecube_arca_gvd,published,"pion decay, (1:2:0)",power law,1.965,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
 txs_flare__icecube_arca_gvd__published__Ec-3.2TeV.csv,txs_flare,icecube_arca_gvd,published,"pion decay, (1:2:0)",power law,3.2,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
 txs_flare__icecube_arca_gvd__published__Ec-32TeV.csv,txs_flare,icecube_arca_gvd,published,"pion decay, (1:2:0)",power law,32,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD
 txs_flare__icecube_arca_gvd__published__true-muon-damped.csv,txs_flare,icecube_arca_gvd,published,"muon damped, (0:1:0)",power law,,"TXS 0506+056, 2014-15 flare, 158 d",IceCube + KM3NeT/ARCA + Baikal-GVD

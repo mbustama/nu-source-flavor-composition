@@ -57,7 +57,10 @@ def mix(color, strength):
 PAL = {'IceCube': '#888888', 'existing': '#88CCEE', 'all eight': '#4477AA', 'lower': '#332288'}
 STY = {k: (c, (mix(c, 0.40), mix(c, 0.75))) for k, c in PAL.items()}
 LAB = {'IceCube': 'IceCube', 'existing': 'IceCube + KM3NeT/ARCA + Baikal-GVD',
-       'all eight': '+ P-ONE, TRIDENT, NEON, HUNT, IceCube-Gen2', 'lower': '+ lower shower thresholds'}
+       'all eight': '+ P-ONE, TRIDENT, NEON, HUNT, IceCube-Gen2',
+       # the water telescopes' shower thresholds in the "lower thresholds" runs (horizontal showers): each published one
+       # (6.9-20 TeV) times 0.33, HUNT's kept at 10 TeV
+       'lower': r'+ lower shower detection thresholds (2.3--10~TeV)'}
 # The telescope sets' file names in data/flavor_triangles/
 TEL = {'IceCube': 'icecube', 'existing': 'icecube_arca_gvd', 'all eight': 'all_eight'}
 BEST = '#AA4499'             # the water telescopes with IceCube's shower turn-on (Paul Tol's purple)
@@ -136,9 +139,9 @@ def cl_lines(ax, levels, fs):
     ax._cl = (levels, 0.75 * fs)
 
 
-def cl_labels(fig):
-    """Each C.L. line's label just above it, at the rightmost of a few positions where it touches no curve, marker,
-    other label or the axes' edge (by measurement)."""
+def cl_labels(fig, xfs=(0.985, 0.85, 0.7, 0.55, 0.4, 0.25, 0.1)):
+    """Each C.L. line's label just above it, at the rightmost of a few positions `xfs` (right ends, in axes fractions)
+    where it touches no curve, marker, other label or the axes' edge (by measurement)."""
     fig.canvas.draw()
     r = fig.canvas.get_renderer()
     pad = 2.0 * fig.dpi / 72
@@ -159,7 +162,7 @@ def cl_labels(fig):
                 obs.append(MPath(xy))
         obs += [t.get_window_extent(r) for t in ax.texts]
         for v, lab in levels:
-            for xf in (0.985, 0.85, 0.7, 0.55, 0.4, 0.25, 0.1):
+            for xf in xfs:
                 t = ax.text(xf, v, lab, transform=ax.get_yaxis_transform(), ha='right', va='bottom', fontsize=fs,
                             color='0.35')
                 b = t.get_window_extent(r)
@@ -229,18 +232,39 @@ def tidy_joins(fig, axes_row=None, axes_col=None):
                 _hide((a.xaxis if which == 'x' else b.yaxis), vals)
 
 
-def legend_below(fig, handles, ncol, pad_pt=6.0, **kw):
-    """A boxed legend centred under everything drawn so far."""
+def legend(where, **kw):
+    """A legend of an axes or a figure in a box with a black border."""
+    return where.legend(**{**dict(frameon=True, edgecolor='k', fancybox=False, framealpha=1.0), **kw})
+
+
+def legend_below(fig, handles, ncol, pad_pt=6.0, span=False, **kw):
+    """A boxed legend centred under everything drawn so far; span=True: the box exactly as wide as the panels, from
+    the left edge of the leftmost to the right edge of the rightmost, its columns spread across it."""
     fig.canvas.draw()
     r = fig.canvas.get_renderer()
     inv = fig.transFigure.inverted()
     ys = [ax.get_tightbbox(r).y0 for ax in fig.axes] + [t.get_window_extent(r).y0 for t in fig.texts]
     xs = [ax.get_window_extent(r) for ax in fig.axes]
-    xc = 0.5 * (min(b.x0 for b in xs) + max(b.x1 for b in xs))
-    return fig.legend(handles=handles, loc='upper center',
-                      bbox_to_anchor=tuple(inv.transform((xc, min(ys) - pad_pt * fig.dpi / 72))),
-                      bbox_transform=fig.transFigure, ncol=ncol, frameon=True, edgecolor='k', fancybox=False,
-                      framealpha=1.0, **kw)
+    x0, x1 = min(b.x0 for b in xs), max(b.x1 for b in xs)
+    y = min(ys) - pad_pt * fig.dpi / 72
+    box = dict(bbox_transform=fig.transFigure, ncol=ncol, frameon=True, edgecolor='k', fancybox=False, framealpha=1.0)
+    if span:
+        (fx0, fy), (fx1, _) = inv.transform([(x0, y), (x1, y)])
+        return fig.legend(handles=handles, loc='upper left', bbox_to_anchor=(fx0, fy, fx1 - fx0, 0.0), mode='expand',
+                          borderaxespad=0.0, **box, **kw)
+    return fig.legend(handles=handles, loc='upper center', bbox_to_anchor=tuple(inv.transform((0.5 * (x0 + x1), y))),
+                      **box, **kw)
+
+
+def shared_xlabel(fig, axes, text):
+    """One x-axis label for a row of panels: centred under them, axes.labelpad below the lowest tick label."""
+    fig.canvas.draw()
+    r = fig.canvas.get_renderer()
+    inv = fig.transFigure.inverted()
+    y = min(ax.get_tightbbox(r).y0 for ax in axes) - plt.rcParams['axes.labelpad'] * fig.dpi / 72
+    xs = [ax.get_window_extent(r) for ax in axes]
+    (xc, yc) = inv.transform((0.5 * (min(b.x0 for b in xs) + max(b.x1 for b in xs)), y))
+    return fig.text(xc, yc, text, ha='center', va='top', fontsize=plt.rcParams['axes.labelsize'])
 
 
 

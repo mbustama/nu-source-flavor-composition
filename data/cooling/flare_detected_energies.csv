@@ -1,0 +1,6 @@
+# The true energies of the neutrinos from the 2014-15 flare (no cooling) that all eight telescopes detect: the central 68% and 90% ranges, for all events and for showers only.
+range,events,log10_E_lo_GeV,log10_E_hi_GeV
+68%,all,3.800651,5.277339
+68%,showers,4.129703,5.271961
+90%,all,3.297768,5.940768
+90%,showers,3.893214,5.866497

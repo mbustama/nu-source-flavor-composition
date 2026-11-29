@@ -151,12 +151,12 @@ def marks_top_right(ax, ms=7, pad_pt=3.0):
     return not any(MPath(p).intersects_path(box, filled=True) for p in polys + [tri])
 
 
-def regions_bottom(fig, handles, y, x0=0.02, x1=0.98, ncol=1, title=None, expand=True):
+def regions_bottom(fig, handles, y, x0=0.02, x1=0.98, ncol=1, title=None, expand=True, title_fs=None):
     """The telescopes' legend under the panels, its top at y (figure coordinates): across the figure's width, or at
-    its own width, centred, when a label would spill out of that box or into its neighbor."""
+    its own width, centred, when a label would spill out of that box or into its neighbor. title='': no title."""
     kw = dict(handler_map=HMAP, title=TITLE if title is None else title, ncol=ncol, fontsize=FONT['text'],
-              title_fontsize=FONT['text'], frameon=True, edgecolor='k', fancybox=False, framealpha=1.0,
-              handlelength=2.0, handleheight=1.2)
+              title_fontsize=FONT['text'] if title_fs is None else title_fs, frameon=True, edgecolor='k',
+              fancybox=False, framealpha=1.0, handlelength=2.0, handleheight=1.2)
     if expand:
         leg = fig.legend(handles=handles, loc='upper left', bbox_to_anchor=(x0, y, x1 - x0, 0), mode='expand', **kw)
         fig.canvas.draw()
@@ -200,11 +200,42 @@ def legends_below(fig, axs, handles, y, ncol=2, gap_pt=10.0):
     return leg, mk
 
 
-def cl_note(ax, text=r'Regions at 68\% and 95\% C.L.', pad=0.03):
+def marks_between(fig, ax_l, ax_r, top, ms=7):
+    """The source compositions' legend (no title) between two neighboring triangles of a row: its centre midway
+    between their apexes, its top at `top` (display units). Returns it and whether it clears every text and the
+    outline of both triangles (by measurement)."""
+    r = fig.canvas.get_renderer()
+    inv = fig.transFigure.inverted()
+    xc = 0.5 * (ax_l.transData.transform((0.5, SQ3 / 2))[0] + ax_r.transData.transform((0.5, SQ3 / 2))[0])
+    leg = fig.legend(handles=[Line2D([], [], ls='', marker=m, ms=ms, mfc=c, mec='k', label=lab_)
+                              for _, m, c, lab_ in BMKS],
+                     loc='upper center', bbox_to_anchor=tuple(inv.transform((xc, top))),
+                     bbox_transform=fig.transFigure, borderaxespad=0.0, fontsize=MARKS_FS * FONT['text'],
+                     borderpad=0.35, labelspacing=0.3, frameon=True, edgecolor='k', fancybox=False, framealpha=1.0,
+                     handletextpad=0.3)
+    leg.get_frame().set_linewidth(BOX['lw'])
+    fig.canvas.draw()
+    b = leg.get_window_extent(r)
+    box = MPath([[b.x0, b.y0], [b.x1, b.y0], [b.x1, b.y1], [b.x0, b.y1]])
+    shapes = [MPath(p) for a in (ax_l, ax_r) for p in text_polygons(a, r)]
+    shapes += [MPath(a.transData.transform([(0, 0), (1, 0), (0.5, SQ3 / 2), (0, 0)])) for a in (ax_l, ax_r)]
+    return leg, not any(box.intersects_path(s, filled=True) for s in shapes)
+
+
+def boxed_text(fig, xy, text, ha, va, rotation=0):
+    """A heading in a rounded box with a black edge, at the display point xy."""
+    return fig.text(*fig.transFigure.inverted().transform(xy), text, ha=ha, va=va, rotation=rotation,
+                    fontsize=FONT['text'], bbox=BOX, multialignment='center')
+
+
+def cl_note(ax, text=r'Regions at 68\% and 95\% C.L.', pad=0.03, halo=False):
     """A plain-text note in the triangle's bottom-right corner: its bottom just above the base, its right end a margin
-    left of the triangle's right side at the text's top. Returns whether it lies inside the triangle."""
+    left of the triangle's right side at the text's top; halo: a white outline, where it lies over the regions.
+    Returns whether it lies inside the triangle."""
+    import matplotlib.patheffects as pe
     fig = ax.figure
-    t = ax.text(1 - pad, pad, text, ha='right', va='bottom', fontsize=MARKS_FS * FONT['text'], zorder=11)
+    t = ax.text(1 - pad, pad, text, ha='right', va='bottom', fontsize=MARKS_FS * FONT['text'], zorder=11,
+                path_effects=[pe.withStroke(linewidth=2.5, foreground='w')] if halo else None)
     for _ in range(4):
         fig.canvas.draw()
         b = t.get_window_extent(fig.canvas.get_renderer()).transformed(ax.transData.inverted())

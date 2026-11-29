@@ -1,27 +1,27 @@
 # N sources with NGC 1068's flux, spread evenly over five equal-area declination bands, fitted jointly; 10 yr.
 # Delta chi^2 with which a true pion-decay source excludes a muon-damped source (0:1:0), a neutron-decay source (1:0:0) and any source that makes no tau neutrinos (f_tau,S = 0).
 n_sources,telescopes,shower_thresholds,systematics,vs_muon_damped,vs_neutron_decay,vs_no_nutau
-5,icecube_arca_gvd,published,all,0.08005422,0.8241899,0.005032141
-10,icecube_arca_gvd,published,all,0.1568051,1.621165,0.00985466
-20,icecube_arca_gvd,published,all,0.308168,3.198837,0.01917386
-30,icecube_arca_gvd,published,all,0.4582902,4.766489,0.02816896
-5,icecube_arca_gvd,published,statistics only,0.09709714,0.9882066,0.005497632
-10,icecube_arca_gvd,published,statistics only,0.1941943,1.976413,0.01099526
-20,icecube_arca_gvd,published,statistics only,0.3883886,3.952827,0.02199053
-30,icecube_arca_gvd,published,statistics only,0.5825828,5.92924,0.03298579
-5,all_eight,published,all,1.277206,12.7923,0.02172725
-10,all_eight,published,all,2.5268,25.32775,0.04285869
-20,all_eight,published,all,4.986356,50.06097,0.08473805
-30,all_eight,published,all,7.40263,74.43557,0.1263814
-5,all_eight,published,statistics only,1.39368,14.32548,0.02226138
-10,all_eight,published,statistics only,2.787359,28.65096,0.04452276
-20,all_eight,published,statistics only,5.574719,57.30192,0.08904553
-30,all_eight,published,statistics only,8.362078,85.95288,0.1335683
-5,all_eight,icecube-turnon,all,2.47975,24.02499,0.02795445
-10,all_eight,icecube-turnon,all,4.86516,46.73412,0.05486346
-20,all_eight,icecube-turnon,all,9.52313,90.92853,0.1080297
-30,all_eight,icecube-turnon,all,14.07037,134.0789,0.1608577
-5,all_eight,icecube-turnon,statistics only,2.669783,27.40292,0.02923709
-10,all_eight,icecube-turnon,statistics only,5.339566,54.80583,0.05847418
-20,all_eight,icecube-turnon,statistics only,10.67913,109.6117,0.1169484
-30,all_eight,icecube-turnon,statistics only,16.0187,164.4175,0.1754225
+5,icecube_arca_gvd,published,all,0.08013633,0.8259175,0.005077624
+10,icecube_arca_gvd,published,all,0.1569139,1.624459,0.009951286
+20,icecube_arca_gvd,published,all,0.308301,3.204935,0.01937557
+30,icecube_arca_gvd,published,all,0.4584385,4.77507,0.02847259
+5,icecube_arca_gvd,published,statistics only,0.09712624,0.9900877,0.005513704
+10,icecube_arca_gvd,published,statistics only,0.1942525,1.980175,0.01102741
+20,icecube_arca_gvd,published,statistics only,0.388505,3.960351,0.02205482
+30,icecube_arca_gvd,published,statistics only,0.5827575,5.940526,0.03308222
+5,all_eight,published,all,1.279273,12.86518,0.02186269
+10,all_eight,published,all,2.530673,25.46694,0.04316198
+20,all_eight,published,all,4.993714,50.32724,0.08541222
+30,all_eight,published,all,7.413446,74.82508,0.1274494
+5,all_eight,published,statistics only,1.395705,14.4179,0.02233062
+10,all_eight,published,statistics only,2.791411,28.83579,0.04466125
+20,all_eight,published,statistics only,5.582821,57.67159,0.0893225
+30,all_eight,published,statistics only,8.374232,86.50738,0.1339837
+5,all_eight,icecube-turnon,all,2.483859,24.14973,0.02802308
+10,all_eight,icecube-turnon,all,4.873461,46.97281,0.05505973
+20,all_eight,icecube-turnon,all,9.539938,91.38632,0.1085407
+30,all_eight,icecube-turnon,all,14.09561,134.7475,0.161712
+5,all_eight,icecube-turnon,statistics only,2.673414,27.55326,0.02925
+10,all_eight,icecube-turnon,statistics only,5.346827,55.10653,0.05849999
+20,all_eight,icecube-turnon,statistics only,10.69365,110.2131,0.117
+30,all_eight,icecube-turnon,statistics only,16.04048,165.3196,0.1755

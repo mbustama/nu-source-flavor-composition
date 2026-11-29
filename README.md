@@ -36,8 +36,10 @@ data/              the numbers behind every figure (CSV)
 | [`fig06_telescopes_and_thresholds.pdf`](figures/paper/fig06_telescopes_and_thresholds.pdf) | **Fig. 6.** NGC 1068: the telescopes added one at a time against the water telescopes' shower threshold. |
 | [`fig07_stacks.pdf`](figures/paper/fig07_stacks.pdf) | **Fig. 7.** Four stacked Seyfert galaxies, and a population of TXS 0506+056-like flares. |
 | [`fig08_source_nue_fraction.pdf`](figures/paper/fig08_source_nue_fraction.pdf) | **Fig. 8.** The fraction of electron neutrinos made at the source, for sources that make no tau neutrinos. |
-| [`fig09_magnetic_field.pdf`](figures/paper/fig09_magnetic_field.pdf) | **Fig. 9.** The magnetic field in the source recovered at 68% C.L. against the true field, from the synchrotron cooling of pions and muons. |
-| [`figA1_telescope_responses.pdf`](figures/paper/figA1_telescope_responses.pdf) | **Fig. A.1.** The eight telescopes' effective areas and angular errors. |
+| [`fig09_cooled_flare.pdf`](figures/paper/fig09_cooled_flare.pdf) | **Fig. 9.** The 2014-15 flare of TXS 0506+056 with its pions and muons cooling in a magnetic field: its flux and flavor fractions at Earth, and the flavor composition the telescopes would measure. |
+| [`fig10_magnetic_field.pdf`](figures/paper/fig10_magnetic_field.pdf) | **Fig. 10.** The magnetic field in the source measured at 68% and 95% C.L. against the true field, for the flare and for the flare with ten times its fluence. |
+| [`figA1_telescope_areas.pdf`](figures/paper/figA1_telescope_areas.pdf) | **Fig. A.1.** The eight telescopes' effective areas for tracks and for showers. |
+| [`figA2_telescope_pointing.pdf`](figures/paper/figA2_telescope_pointing.pdf) | **Fig. A.2.** The eight telescopes' median angular errors for tracks and for showers. |
 | [`figC1_events_energy_ngc1068.pdf`](figures/paper/figC1_events_energy_ngc1068.pdf) | **Fig. C.1.** Events around NGC 1068 against measured energy, per telescope and sample: the source's, per flavor, and the backgrounds. |
 | [`figE1_cooling.pdf`](figures/paper/figE1_cooling.pdf) | **Fig. E.1.** How strongly a source without synchrotron cooling is excluded, against the true critical energy. |
 | [`figF1_shower_threshold.pdf`](figures/paper/figF1_shower_threshold.pdf) | **Fig. F.1.** How strongly muon damping, neutron decay and no tau neutrinos are excluded, against the water telescopes' shower threshold. |
@@ -63,6 +65,7 @@ data/              the numbers behind every figure (CSV)
 | [`nue_fraction_profiles.pdf`](figures/flavor_at_the_source/nue_fraction_profiles.pdf) | Δχ² against the electron-neutrino fraction at the source, for single sources. |
 | [`nue_fraction_intervals.pdf`](figures/flavor_at_the_source/nue_fraction_intervals.pdf) | The 68% and 95% intervals on the electron-neutrino fraction at the source, for every source, stack and telescope set. |
 | [`cooled_sources.pdf`](figures/flavor_at_the_source/cooled_sources.pdf) | Sources whose pions and muons cool, fitted with one constant composition; their true composition from low to high energy. |
+| [`magnetic_field_with_existing.pdf`](figures/flavor_at_the_source/magnetic_field_with_existing.pdf) | As Fig. 10, with a third panel: the brighter flare seen by the existing telescopes alone. |
 
 ### `figures/what_it_takes/`
 
@@ -83,7 +86,8 @@ data/              the numbers behind every figure (CSV)
 | File | Description |
 |---|---|
 | [`fluxes.pdf`](figures/inputs/fluxes.pdf) | The sources' spectra, NGC 1068's model spectra, the stacked Seyfert galaxies, and the atmospheric and diffuse background fluxes. |
-| [`telescope_responses_ngc1068_bins.pdf`](figures/inputs/telescope_responses_ngc1068_bins.pdf) | The telescopes' effective areas and angular errors, in the bins of NGC 1068's analysis. |
+| [`telescope_areas_ngc1068_bins.pdf`](figures/inputs/telescope_areas_ngc1068_bins.pdf) | As Fig. A.1, in the bins of NGC 1068's analysis. |
+| [`telescope_pointing_ngc1068_bins.pdf`](figures/inputs/telescope_pointing_ngc1068_bins.pdf) | As Fig. A.2, in the bins of NGC 1068's analysis. |
 | [`events_energy_txs_steady.pdf`](figures/inputs/events_energy_txs_steady.pdf) | Events around the steady TXS 0506+056 against measured energy. |
 | [`events_energy_txs_flare.pdf`](figures/inputs/events_energy_txs_flare.pdf) | Events around the 2014-15 flare against measured energy. |
 | [`events_angle_ngc1068.pdf`](figures/inputs/events_angle_ngc1068.pdf) | Events around NGC 1068 against the angle from the source. |
@@ -96,10 +100,10 @@ data/              the numbers behind every figure (CSV)
 | File | What it draws |
 |---|---|
 | [`1_flavor_at_earth.ipynb`](notebooks/1_flavor_at_earth.ipynb) | The flavor triangles: Figs. 1, 4, 5, 6 and 7, and the triangles in `figures/flavor_at_earth/`. |
-| [`2_flavor_at_the_source.ipynb`](notebooks/2_flavor_at_the_source.ipynb) | The electron-neutrino fraction at the source and the magnetic field: Figs. 8, 9 and E.1, and `figures/flavor_at_the_source/`. |
+| [`2_flavor_at_the_source.ipynb`](notebooks/2_flavor_at_the_source.ipynb) | The electron-neutrino fraction at the source and the magnetic field: Figs. 8, 9, 10 and E.1, and `figures/flavor_at_the_source/`. |
 | [`3_what_it_takes.ipynb`](notebooks/3_what_it_takes.ipynb) | Lower shower thresholds, more sources, brighter flares: Fig. F.1 and `figures/what_it_takes/`. |
 | [`4_robustness.ipynb`](notebooks/4_robustness.ipynb) | NGC 1068's spectrum, the modeling choices and IceCube's samples: Figs. F.2 and F.3, and `figures/robustness/`. |
-| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | The sources and the telescopes' sites, spectra, fluxes, the telescopes and the events: Figs. 2, 3, A.1 and C.1, and `figures/inputs/`. |
+| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | The sources and the telescopes' sites, spectra, fluxes, the telescopes and the events: Figs. 2, 3, A.1, A.2 and C.1, and `figures/inputs/`. |
 
 ## Plotting code (`plotting/`)
 
@@ -133,13 +137,15 @@ Each file's description is the first line of its own header.
 | [`shower_threshold_published.csv`](data/benchmark_exclusion/shower_threshold_published.csv) | Each water telescope's published shower selection: half-efficiency deposited energy for horizontal showers. |
 | [`variants.csv`](data/benchmark_exclusion/variants.csv) | Each alternative modeling choice made alone, all eight telescopes: Delta chi^2 with the alternative over Delta chi^2 of the main result, against muon damping and neutron decay. |
 
-### `data/cooling/` (2 files)
+### `data/cooling/` (4 files)
 
 Sources whose pions and muons cool by synchrotron losses.
 
 | File | Description |
 |---|---|
-| [`critical_energy_profiles.csv`](data/cooling/critical_energy_profiles.csv) | Delta chi^2 against the fitted critical energy, for each true critical energy; all eight telescopes. The magnetic field follows from E_c [GeV] = 1.965e9 / (B / 1 G). |
+| [`critical_energy_profiles.csv`](data/cooling/critical_energy_profiles.csv) | Delta chi^2 against the fitted critical energy, for each true critical energy; all eight telescopes (for the flare with ten times the fluence, also the existing ones). The magnetic field follows from E_c [GeV] = 1.965e9 / (B / 1 G). |
+| [`flare_cooled_fluxes.csv`](data/cooling/flare_cooled_fluxes.csv) | The 2014-15 flare of TXS 0506+056 with synchrotron cooling of its pions and muons in a magnetic field B (E_c = 200, 20, 2 TeV for B = 1e4, 1e5, 1e6 G), for the same pions produced: E^2 times the all-flavor flux at Earth [GeV cm^-2 s^-1], averaged over the 158 days, and the flavor fractions at Earth (empty where no flux is left). |
+| [`flare_detected_energies.csv`](data/cooling/flare_detected_energies.csv) | The true energies of the neutrinos from the 2014-15 flare (no cooling) that all eight telescopes detect: the central 68% and 90% ranges, for all events and for showers only. |
 | [`no_cooling.csv`](data/cooling/no_cooling.csv) | A source whose pions and muons cool by synchrotron losses above a critical energy E_c: Delta chi^2 with which a source without cooling is excluded. spectrum: the intrinsic spectrum known, or with a free curvature (unknown). E_c [GeV] = 1.965e9 / (B / 1 G). |
 
 ### `data/events/` (6 files)
@@ -163,9 +169,9 @@ The weights of the population of flares.
 |---|---|
 | [`flare_population.csv`](data/flare_population/flare_population.csv) | Expected number of TXS 0506+056-like flares in 10 yr per fluence bin (bins start at fluence_lo and are 0.6 x fluence_lo wide on the plot), for N(>F) proportional to F^-3/2 with one flare at least as bright as the 2014-15 flare per decade. |
 
-### `data/flavor_triangles/` (148 files)
+### `data/flavor_triangles/` (154 files)
 
-Δχ² on a grid of flavor compositions at Earth, one file per triangle. File names: `<source>__<telescopes>__<shower thresholds>[__true-<composition>][__spectrum-<model>][__Ec-<critical energy>]`; `index.csv` says what each file holds.
+Δχ² on a grid of flavor compositions at Earth, one file per triangle. File names: `<source>__<telescopes>__<shower thresholds>[__true-<composition>][__spectrum-<model>][__Ec-<critical energy> or __B-<magnetic field>]`; `index.csv` says what each file holds.
 
 <details><summary>Every file</summary>
 
@@ -232,6 +238,9 @@ The weights of the population of flares.
 | [`txs_flare__all_eight__lower-2.3TeV.csv`](data/flavor_triangles/txs_flare__all_eight__lower-2.3TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Lowered: KM3NeT/ARCA at 2.3 TeV; true composition at the source: pion decay, (1:2:0); spectrum: power law |
 | [`txs_flare__all_eight__lower-4.1TeV.csv`](data/flavor_triangles/txs_flare__all_eight__lower-4.1TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Lowered: KM3NeT/ARCA at 4.1 TeV; true composition at the source: pion decay, (1:2:0); spectrum: power law |
 | [`txs_flare__all_eight__published.csv`](data/flavor_triangles/txs_flare__all_eight__published.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law |
+| [`txs_flare__all_eight__published__B-1e4G.csv`](data/flavor_triangles/txs_flare__all_eight__published__B-1e4G.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 196 TeV |
+| [`txs_flare__all_eight__published__B-1e5G.csv`](data/flavor_triangles/txs_flare__all_eight__published__B-1e5G.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 19.6 TeV |
+| [`txs_flare__all_eight__published__B-1e6G.csv`](data/flavor_triangles/txs_flare__all_eight__published__B-1e6G.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 1.97 TeV |
 | [`txs_flare__all_eight__published__Ec-3.2TeV.csv`](data/flavor_triangles/txs_flare__all_eight__published__Ec-3.2TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 3.2 TeV |
 | [`txs_flare__all_eight__published__Ec-32TeV.csv`](data/flavor_triangles/txs_flare__all_eight__published__Ec-32TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 32 TeV |
 | [`txs_flare__all_eight__published__true-muon-damped.csv`](data/flavor_triangles/txs_flare__all_eight__published__true-muon-damped.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: All eight: ... + P-ONE + TRIDENT + NEON + HUNT + IceCube-Gen2; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: muon damped, (0:1:0); spectrum: power law |
@@ -247,6 +256,9 @@ The weights of the population of flares.
 | [`txs_flare__icecube_arca_gvd__lower-2.3TeV.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__lower-2.3TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Lowered: KM3NeT/ARCA at 2.3 TeV; true composition at the source: pion decay, (1:2:0); spectrum: power law |
 | [`txs_flare__icecube_arca_gvd__lower-4.1TeV.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__lower-4.1TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Lowered: KM3NeT/ARCA at 4.1 TeV; true composition at the source: pion decay, (1:2:0); spectrum: power law |
 | [`txs_flare__icecube_arca_gvd__published.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__published.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law |
+| [`txs_flare__icecube_arca_gvd__published__B-1e4G.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__published__B-1e4G.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 196 TeV |
+| [`txs_flare__icecube_arca_gvd__published__B-1e5G.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__published__B-1e5G.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 19.6 TeV |
+| [`txs_flare__icecube_arca_gvd__published__B-1e6G.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__published__B-1e6G.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 1.97 TeV |
 | [`txs_flare__icecube_arca_gvd__published__Ec-3.2TeV.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__published__Ec-3.2TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 3.2 TeV |
 | [`txs_flare__icecube_arca_gvd__published__Ec-32TeV.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__published__Ec-32TeV.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: pion decay, (1:2:0); spectrum: power law; critical energy 32 TeV |
 | [`txs_flare__icecube_arca_gvd__published__true-muon-damped.csv`](data/flavor_triangles/txs_flare__icecube_arca_gvd__published__true-muon-damped.csv) | TXS 0506+056, 2014-15 flare, 158 d; telescopes: IceCube + KM3NeT/ARCA + Baikal-GVD; Published shower selections (KM3NeT/ARCA: 6.9 TeV); true composition at the source: muon damped, (0:1:0); spectrum: power law |
@@ -377,10 +389,10 @@ The telescopes' effective areas, angular errors and event counts.
 
 | File | Description |
 |---|---|
-| [`angular_errors__ngc1068_bins.csv`](data/telescopes/angular_errors__ngc1068_bins.csv) | Median angle between a source neutrino and its event, against measured energy, at NGC 1068's declination, in the bins of its analysis. |
-| [`angular_errors__txs_declination.csv`](data/telescopes/angular_errors__txs_declination.csv) | Median angle between a source neutrino and its event, against measured energy, at TXS 0506+056's declination (+5.7 deg). |
-| [`effective_areas__ngc1068_bins.csv`](data/telescopes/effective_areas__ngc1068_bins.csv) | Effective area at NGC 1068's declination, in the bins of its analysis, averaged over the day: nu_mu + nubar_mu for tracks, nu_e + nubar_e for showers (per neutrino, nu and nubar averaged). |
-| [`effective_areas__txs_declination.csv`](data/telescopes/effective_areas__txs_declination.csv) | Effective area at TXS 0506+056's declination (+5.7 deg), averaged over the day: nu_mu + nubar_mu for tracks, nu_e + nubar_e for showers (per neutrino, nu and nubar averaged). |
+| [`angular_errors__ngc1068_bins.csv`](data/telescopes/angular_errors__ngc1068_bins.csv) | Median angle between a source neutrino and its event, against measured energy, at NGC 1068's declination, in the bins of its analysis. Baikal-GVD's showers: the 3 deg its collaboration states. |
+| [`angular_errors__txs_declination.csv`](data/telescopes/angular_errors__txs_declination.csv) | Median angle between a source neutrino and its event, against measured energy, at TXS 0506+056's declination (+5.7 deg). Baikal-GVD's showers: the 3 deg its collaboration states. |
+| [`effective_areas__ngc1068_bins.csv`](data/telescopes/effective_areas__ngc1068_bins.csv) | Effective area at NGC 1068's declination, in the bins of its analysis, averaged over the day: nu_mu + nubar_mu for tracks, nu_e + nubar_e for showers (per neutrino, nu and nubar averaged). KM3NeT/ARCA's and Baikal-GVD's track areas on the energy bins of the tables they come from. |
+| [`effective_areas__txs_declination.csv`](data/telescopes/effective_areas__txs_declination.csv) | Effective area at TXS 0506+056's declination (+5.7 deg), averaged over the day: nu_mu + nubar_mu for tracks, nu_e + nubar_e for showers (per neutrino, nu and nubar averaged). KM3NeT/ARCA's and Baikal-GVD's track areas on the energy bins of the tables they come from. |
 | [`event_counts.csv`](data/telescopes/event_counts.csv) | Events in 10 yr inside the innermost ring of each measured-energy bin (radius: half the source's median angular error there), summed over energy. |
 
 ## Citation

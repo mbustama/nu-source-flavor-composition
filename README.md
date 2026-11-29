@@ -28,7 +28,7 @@ data/              the numbers behind every figure (CSV)
 
 | File | Description |
 |---|---|
-| [`fig01_ngc1068.pdf`](figures/paper/fig01_ngc1068.pdf) | **Fig. 1.** NGC 1068: the flavor composition at Earth that the telescopes could measure in 10 years, with published and lower shower thresholds. |
+| [`fig01_steady_source_and_flare.pdf`](figures/paper/fig01_steady_source_and_flare.pdf) | **Fig. 1.** The flavor composition at Earth that the telescopes could measure from NGC 1068 in 10 years and from the 2014-15 flare of TXS 0506+056, as observed and ten times brighter, with published and lower shower thresholds. |
 | [`fig02_schematic.pdf`](figures/paper/fig02_schematic.pdf) | **Fig. 2.** A schematic: the two kinds of source, the flavor composition at the source and at Earth, and the telescopes' sites. |
 | [`fig03_spectra.pdf`](figures/paper/fig03_spectra.pdf) | **Fig. 3.** The sources' neutrino spectra, IceCube's measurements and the diffuse flux, with the shower thresholds. |
 | [`fig04_steady_sources.pdf`](figures/paper/fig04_steady_sources.pdf) | **Fig. 4.** NGC 1068 and the steady TXS 0506+056, at the published shower thresholds and at lower ones. |

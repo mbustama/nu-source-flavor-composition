@@ -151,12 +151,13 @@ def marks_top_right(ax, ms=7, pad_pt=3.0):
     return not any(MPath(p).intersects_path(box, filled=True) for p in polys + [tri])
 
 
-def regions_bottom(fig, handles, y, x0=0.02, x1=0.98, ncol=1, title=None, expand=True, title_fs=None):
+def regions_bottom(fig, handles, y, x0=0.02, x1=0.98, ncol=1, title=None, expand=True, title_fs=None, **extra):
     """The telescopes' legend under the panels, its top at y (figure coordinates): across the figure's width, or at
     its own width, centred, when a label would spill out of that box or into its neighbor. title='': no title."""
     kw = dict(handler_map=HMAP, title=TITLE if title is None else title, ncol=ncol, fontsize=FONT['text'],
               title_fontsize=FONT['text'] if title_fs is None else title_fs, frameon=True, edgecolor='k',
               fancybox=False, framealpha=1.0, handlelength=2.0, handleheight=1.2)
+    kw.update(extra)                                  # e.g. tighter spacing (Fig. 1's one-row legend)
     if expand:
         leg = fig.legend(handles=handles, loc='upper left', bbox_to_anchor=(x0, y, x1 - x0, 0), mode='expand', **kw)
         fig.canvas.draw()

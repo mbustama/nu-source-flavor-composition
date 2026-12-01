@@ -14,6 +14,7 @@ The paper forecasts how well eight neutrino telescopes could measure the flavor 
 
 ```
 README.md          this file
+LICENSE            the license (GNU GPL v3)
 requirements.txt   the Python packages the notebooks need
 make_figures.py    runs every notebook, redrawing every figure
 notebooks/         one notebook per topic, each figure explained
@@ -40,7 +41,7 @@ data/              the numbers behind every figure (CSV)
 | [`fig10_magnetic_field.pdf`](figures/paper/fig10_magnetic_field.pdf) | **Fig. 10.** The magnetic field in the source measured at 68% and 95% C.L. against the true field, for the flare and for the flare with ten times its fluence. |
 | [`figA1_telescope_areas.pdf`](figures/paper/figA1_telescope_areas.pdf) | **Fig. A.1.** The eight telescopes' effective areas for tracks and for showers. |
 | [`figA2_telescope_pointing.pdf`](figures/paper/figA2_telescope_pointing.pdf) | **Fig. A.2.** The eight telescopes' median angular errors for tracks and for showers. |
-| [`figC1_events_energy_ngc1068.pdf`](figures/paper/figC1_events_energy_ngc1068.pdf) | **Fig. C.1.** Events around NGC 1068 against measured energy, per telescope and sample: the source's, per flavor, and the backgrounds. |
+| [`figB1_events_energy_ngc1068.pdf`](figures/paper/figB1_events_energy_ngc1068.pdf) | **Fig. B.1.** Events around NGC 1068 against measured energy, per telescope and sample: the source's, per flavor, and the backgrounds. |
 | [`figE1_cooling.pdf`](figures/paper/figE1_cooling.pdf) | **Fig. E.1.** How strongly a source without synchrotron cooling is excluded, against the true critical energy. |
 | [`figF1_shower_threshold.pdf`](figures/paper/figF1_shower_threshold.pdf) | **Fig. F.1.** How strongly muon damping, neutron decay and no tau neutrinos are excluded, against the water telescopes' shower threshold. |
 | [`figF2_ngc1068_model_spectra.pdf`](figures/paper/figF2_ngc1068_model_spectra.pdf) | **Fig. F.2.** NGC 1068 with four spectra: IceCube's power law, a power law with a cutoff, and the disk-corona and torus-wind models. |
@@ -103,7 +104,7 @@ data/              the numbers behind every figure (CSV)
 | [`2_flavor_at_the_source.ipynb`](notebooks/2_flavor_at_the_source.ipynb) | The electron-neutrino fraction at the source and the magnetic field: Figs. 8, 9, 10 and E.1, and `figures/flavor_at_the_source/`. |
 | [`3_what_it_takes.ipynb`](notebooks/3_what_it_takes.ipynb) | Lower shower thresholds, more sources, brighter flares: Fig. F.1 and `figures/what_it_takes/`. |
 | [`4_robustness.ipynb`](notebooks/4_robustness.ipynb) | NGC 1068's spectrum, the modeling choices and IceCube's samples: Figs. F.2 and F.3, and `figures/robustness/`. |
-| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | The sources and the telescopes' sites, spectra, fluxes, the telescopes and the events: Figs. 2, 3, A.1, A.2 and C.1, and `figures/inputs/`. |
+| [`5_inputs.ipynb`](notebooks/5_inputs.ipynb) | The sources and the telescopes' sites, spectra, fluxes, the telescopes and the events: Figs. 2, 3, A.1, A.2 and B.1, and `figures/inputs/`. |
 
 ## Plotting code (`plotting/`)
 
@@ -409,4 +410,4 @@ The paper's reference will be added here.
 
 ## License
 
-To be decided.
+This repository, its code, data and figures, is released under the GNU General Public License, version 3; see [`LICENSE`](LICENSE).

@@ -63,6 +63,13 @@ def triangle(source, telescopes, thresholds='published', truth='pion-decay', spe
     return np.c_[t['f_e'], t['f_mu'], t['f_tau']], t['delta_chi2']
 
 
+def icecube_diffuse():
+    """IceCube's measured flavor composition of the diffuse flux (MESE, 2026), as triangle() returns a grid: (points,
+    ts), with ts = -2 Delta ln L. data/icecube_diffuse_flavor/icecube_mese_2026.csv says where it comes from."""
+    t = table('icecube_diffuse_flavor/icecube_mese_2026.csv')
+    return np.c_[t['f_e'], t['f_mu'], t['f_tau']], t['ts']
+
+
 def true_path(source, ec_TeV):
     """The true flavor composition at Earth of a cooled source, from low to high energy: an (n, 3) array."""
     t = table(f'flavor_triangles/{source}__true_path__Ec-{ec_TeV:.2g}TeV.csv')

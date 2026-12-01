@@ -334,6 +334,14 @@ The weights of the population of flares.
 
 </details>
 
+### `data/icecube_diffuse_flavor/` (1 files)
+
+IceCube's measured flavor composition of the diffuse flux (MESE, 11.4 yr; data release doi:10.7910/DVN/CBNMEB, CC0 1.0), drawn in Fig. 1.
+
+| File | Description |
+|---|---|
+| [`icecube_mese_2026.csv`](data/icecube_diffuse_flavor/icecube_mese_2026.csv) | IceCube's measured flavor composition of the diffuse flux of high-energy neutrinos: -2 Delta ln L (ts) over the flavor triangle at Earth, from 11.4 years of MESE events, for a broken power law (IceCube, Phys. Rev. Lett. 137, 081002 (2026), arXiv:2510.24957; data release doi:10.7910/DVN/CBNMEB, CC0 1.0). |
+
 ### `data/maps/` (2 files)
 
 The telescopes' sites and the land outlines drawn in Fig. 2.

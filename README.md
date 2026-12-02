@@ -406,7 +406,7 @@ The telescopes' effective areas, angular errors and event counts.
 
 ## Citation
 
-The paper's reference will be added here.
+M. Bustamante, *Measuring the flavor composition of high-energy astrophysical neutrino sources*, [arXiv:2612.02406](https://arxiv.org/abs/2612.02406) [astro-ph.HE] (2026).
 
 ## License
 

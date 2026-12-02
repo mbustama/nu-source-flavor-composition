@@ -1,6 +1,6 @@
 # Measuring the flavor composition of high-energy astrophysical neutrino sources
 
-The figures of the paper, more figures, the numbers behind every one of them, and the code that draws them. By Mauricio Bustamante (Niels Bohr Institute, University of Copenhagen). The paper's arXiv link will be added here.
+The figures of the paper, more figures, the numbers behind every one of them, and the code that draws them. By Mauricio Bustamante (Niels Bohr Institute, University of Copenhagen). The paper: [arXiv:2612.02406](https://arxiv.org/abs/2612.02406).
 
 The paper forecasts how well eight neutrino telescopes could measure the flavor composition of the high-energy neutrinos from individual sources: IceCube, KM3NeT/ARCA, Baikal-GVD, P-ONE, TRIDENT, NEON, HUNT and IceCube-Gen2. Unless a figure says otherwise, the forecasts assume 10 years of data per telescope for steady sources and 158 days for the 2014-15 flare of TXS 0506+056, a source composition from pion decay, and every systematic uncertainty fitted.
 
@@ -406,7 +406,23 @@ The telescopes' effective areas, angular errors and event counts.
 
 ## Citation
 
+If you use these results, data or code, please cite the paper:
+
 M. Bustamante, *Measuring the flavor composition of high-energy astrophysical neutrino sources*, [arXiv:2612.02406](https://arxiv.org/abs/2612.02406) [astro-ph.HE] (2026).
+
+BibTeX, from [INSPIRE](https://inspirehep.net/literature/3236536):
+
+```bibtex
+@article{Bustamante:2026kbl,
+    author = "Bustamante, Mauricio",
+    title = "{Measuring the flavor composition of high-energy astrophysical neutrino sources}",
+    eprint = "2612.02406",
+    archivePrefix = "arXiv",
+    primaryClass = "astro-ph.HE",
+    month = "12",
+    year = "2026"
+}
+```
 
 ## License
 
